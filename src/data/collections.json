@@ -585,7 +585,33 @@
       "/images/decks/dota/sorin-of-house-markov.jpg",
       "/images/decks/dota/akasha-na-escadaria-infernal.jpg"
     ],
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/dota/acolito-vampirico-no-circulo-rubro.jpg",
+        "name": "Acólito Vampírico no Círculo Rubro",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/dota/guardiao-de-skywrath-em-vidro-translucido.jpg",
+        "name": "Guardião de Skywrath em vidro translúcido",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/dota/runa-dourada-sobre-o-rio.jpg",
+        "name": "Runa Dourada sobre o Rio",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dota/serva-alada-em-mergulho-carmesim.jpg",
+        "name": "Serva Alada em Mergulho Carmesim",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/dota/tango-da-floresta-translucido.jpg",
+        "name": "Tango da Floresta translúcido",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "",
     "manualUrl": "",
