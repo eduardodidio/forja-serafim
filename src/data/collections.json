@@ -205,7 +205,7 @@
     "name": "Batman",
     "image": "/images/covers/batman.jpg",
     "description": "Deck temático Batman (Comandante Tony Stark // The Invincible Iron Man)",
-    "cardCount": 100,
+    "cardCount": 118,
     "tokens": [
       {
         "image": "/images/tokens/batman/batdrone-de-reconhecimento.jpg",
