@@ -610,6 +610,11 @@
         "image": "/images/tokens/dota/tango-da-floresta-translucido.jpg",
         "name": "Tango da Floresta translúcido",
         "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dota/bencao-da-cidade-de-muerta.jpg",
+        "name": "Bênção da Cidade de Muerta",
+        "quantity": 1
       }
     ],
     "moxfieldUrl": "",
