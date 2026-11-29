@@ -570,5 +570,19 @@
     "manualUrl": "",
     "videoUrl": "",
     "hidden": false
+  },
+  {
+    "slug": "dota",
+    "name": "Dota",
+    "image": "/images/covers/dota.jpg",
+    "description": "Deck temático do universo de Dota 2",
+    "cardCount": 100,
+    "sampleImages": [],
+    "tokens": [],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
   }
 ]
