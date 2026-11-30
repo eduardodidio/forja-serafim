@@ -1,5 +1,6 @@
 import collectionsData from "@/data/collections.json";
 import testimonialsData from "@/data/testimonials.json";
+import testimonialsSettingsData from "@/data/testimonials-settings.json";
 import settingsData from "@/data/settings.json";
 import pricingData from "@/data/pricing.json";
 
@@ -25,9 +26,17 @@ export type Collection = {
 };
 
 export type Testimonial = {
+  id: string;
   name: string;
+  email: string;
   text: string;
   deck: string;
+  status: "pending" | "approved" | "rejected";
+  createdAt: string;
+};
+
+export type TestimonialsSettings = {
+  maxDisplay: number;
 };
 
 export type PricingProduct = {
@@ -60,7 +69,12 @@ export type PricingData = {
 
 export const collections: Collection[] = collectionsData;
 export const visibleCollections: Collection[] = collectionsData.filter((c) => !c.hidden);
-export const testimonials: Testimonial[] = testimonialsData as Testimonial[];
+export const testimonialsSettings: TestimonialsSettings =
+  testimonialsSettingsData as TestimonialsSettings;
+const allTestimonials = testimonialsData as Testimonial[];
+export const testimonials: Testimonial[] = allTestimonials
+  .filter((t) => t.status === "approved")
+  .slice(0, testimonialsSettings.maxDisplay);
 export const WHATSAPP_URL: string = settingsData.whatsappUrl;
 export const pricing: PricingData = pricingData as PricingData;
 export const pricingProducts: PricingProduct[] = pricingData.products as PricingProduct[];

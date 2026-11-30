@@ -45,6 +45,7 @@ export function SiteFooter() {
               { href: "/#colecoes", label: "Colecoes" },
               { href: "/#sobre", label: "Sobre" },
               { href: "/#valores", label: "Valores" },
+              { href: "/#depoimentos", label: "Depoimentos" },
               { href: "/#contato", label: "Contato" },
             ].map((l) => (
               <li key={l.href}>

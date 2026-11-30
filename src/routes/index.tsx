@@ -7,7 +7,6 @@ import {
   Gem,
   Package,
   Palette,
-  Quote,
   Sparkles,
   Star,
 } from "lucide-react";
@@ -19,6 +18,8 @@ import { PricingSection } from "@/components/pricing-section";
 import { ShippingSimulator } from "@/components/shipping-simulator";
 import { SobreSection } from "@/components/sobre-section";
 import { ContatoSection } from "@/components/contato-section";
+import { TestimonialForm } from "@/components/testimonial-form";
+import { TestimonialsCarousel } from "@/components/testimonials-carousel";
 import { visibleCollections, testimonials, WHATSAPP_URL, whatsappLink } from "@/lib/store-data";
 
 import { useReveal } from "@/hooks/useReveal";
@@ -187,8 +188,8 @@ function Home() {
       {/* Sobre */}
       <SobreSection />
 
-      {/* Depoimentos — só exibe quando houver reviews reais */}
-      {testimonials.length > 0 && <TestimonialsSection />}
+      {/* Depoimentos */}
+      <TestimonialsSection />
 
       {/* Contato */}
       <ContatoSection />
@@ -443,29 +444,21 @@ function ThemeBuilderSection() {
 
 function TestimonialsSection() {
   return (
-    <section className="mx-auto max-w-7xl px-5 py-16">
+    <section id="depoimentos" className="mx-auto max-w-7xl px-5 py-16">
       <p className="text-xs uppercase tracking-[0.3em] text-gold">Depoimentos</p>
       <h2 className="mt-3 text-3xl sm:text-4xl">O que dizem nossos clientes</h2>
 
-      <div className="mt-10 grid gap-6 sm:grid-cols-2">
-        {testimonials.map((t, i) => (
-          <Reveal key={i} direction={i % 2 === 0 ? "left" : "right"} delay={i * 100}>
-            <div className="surface-card p-7">
-              <Quote className="size-5 text-gold/40" />
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">"{t.text}"</p>
-              <div className="mt-5 flex items-center gap-3 border-t border-border/50 pt-4">
-                <div className="flex size-9 items-center justify-center rounded-full bg-gold/10 font-display text-sm text-gold">
-                  {t.name.charAt(0)}
-                </div>
-                <div>
-                  <p className="text-sm font-medium">{t.name}</p>
-                  <p className="text-xs text-muted-foreground">{t.deck}</p>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-        ))}
-      </div>
+      {testimonials.length > 0 && (
+        <Reveal>
+          <div className="mt-10">
+            <TestimonialsCarousel testimonials={testimonials} />
+          </div>
+        </Reveal>
+      )}
+
+      <Reveal>
+        <TestimonialForm />
+      </Reveal>
     </section>
   );
 }

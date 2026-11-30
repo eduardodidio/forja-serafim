@@ -13,3 +13,7 @@ export const VIDEOS_DIR = resolve(PROJECT_ROOT, "public/videos/decks");
 export const TOKENS_DIR = resolve(PROJECT_ROOT, "public/images/tokens");
 export const SETTINGS_JSON = resolve(PROJECT_ROOT, "src/data/settings.json");
 export const PRICING_JSON = resolve(PROJECT_ROOT, "src/data/pricing.json");
+export const TESTIMONIALS_SETTINGS_JSON = resolve(
+  PROJECT_ROOT,
+  "src/data/testimonials-settings.json",
+);

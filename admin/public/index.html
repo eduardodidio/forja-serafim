@@ -765,23 +765,29 @@
 
       <!-- Testimonials Tab -->
       <div id="panel-testimonials" class="hidden fade-in">
-        <div class="flex items-center justify-between mb-6">
-          <h2 class="text-xl font-semibold font-display">Depoimentos</h2>
-          <button onclick="openAddTestimonial()" class="btn btn-gold">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M12 4v16m8-8H4"
-              />
-            </svg>
-            Novo depoimento
-          </button>
+        <h2 class="text-xl font-semibold font-display mb-6">Depoimentos</h2>
+
+        <!-- Section A: Pending moderation -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <h3 class="text-base font-semibold text-amber-400 font-display">Aguardando Moderacao</h3>
+            <span id="pending-count-badge" class="badge bg-amber-500/20 text-amber-400 text-[10px] py-0 px-1.5 hidden">0</span>
+          </div>
+          <div id="pending-testimonials-list" class="grid gap-4">
+            <div class="skeleton h-28 w-full"></div>
+          </div>
         </div>
-        <div id="testimonials-list" class="grid gap-4">
-          <div class="skeleton h-28 w-full"></div>
-          <div class="skeleton h-28 w-full"></div>
+
+        <!-- Section B: Approved -->
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <h3 class="text-base font-semibold text-gray-200 font-display">Depoimentos Aprovados</h3>
+            <span id="approved-count-badge" class="badge badge-gold text-[10px] py-0 px-1.5 hidden">0</span>
+          </div>
+          <p id="max-display-warning" class="text-xs text-amber-400/80 mb-4 hidden"></p>
+          <div id="approved-testimonials-list" class="grid gap-4">
+            <div class="skeleton h-28 w-full"></div>
+          </div>
         </div>
       </div>
 
@@ -877,6 +883,49 @@
             </div>
             <div class="flex justify-end pt-2">
               <button onclick="saveSettings()" id="btn-save-settings" class="btn btn-gold" disabled>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+                Salvar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card max-w-xl mt-6">
+          <div class="section-divider">
+            <span class="text-sm font-semibold text-gold flex items-center gap-2 font-display">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+              Depoimentos
+            </span>
+          </div>
+          <div class="space-y-4 mt-4">
+            <div>
+              <label class="text-xs font-medium text-gray-400 mb-1.5 block uppercase tracking-wider"
+                >Maximo de depoimentos no site</label
+              >
+              <div class="flex items-center gap-3">
+                <input
+                  id="f-max-testimonials"
+                  type="number"
+                  class="input w-24"
+                  min="3"
+                  max="30"
+                  value="9"
+                />
+                <span class="text-xs text-gray-500">Minimo 3, maximo 30 (exibidos em grupos de 3)</span>
+              </div>
+            </div>
+            <div class="flex justify-end pt-2">
+              <button onclick="saveTestimonialsSettings()" class="btn btn-gold">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path
                     stroke-linecap="round"
@@ -1169,8 +1218,9 @@
         } else {
           cc.classList.add("hidden");
         }
-        if (testimonials.length > 0) {
-          ct.textContent = testimonials.length;
+        const pendingCount = testimonials.filter(t => t.status === 'pending').length;
+        if (pendingCount > 0) {
+          ct.textContent = pendingCount;
           ct.classList.remove("hidden");
         } else {
           ct.classList.add("hidden");
@@ -1195,6 +1245,7 @@
           originAddress: settings.originAddress || "",
         });
         document.getElementById("btn-save-settings").disabled = true;
+        await loadTestimonialsSettings();
       }
 
       function onSettingsChange() {
@@ -1232,6 +1283,44 @@
         settingsOriginal = JSON.stringify({ whatsappUrl, originCep, originAddress });
         btn.disabled = true;
         toast("Configuracoes salvas!");
+      }
+
+      // --- Testimonials Settings ---
+      async function loadTestimonialsSettings() {
+        try {
+          const res = await apiFetch(`${API}/api/testimonials/settings`);
+          if (!res.ok) return;
+          const data = await res.json();
+          const input = document.getElementById("f-max-testimonials");
+          if (input && data.maxDisplay != null) {
+            input.value = data.maxDisplay;
+          }
+        } catch (err) {
+          console.warn("Erro ao carregar config de depoimentos:", err);
+        }
+      }
+
+      async function saveTestimonialsSettings() {
+        const input = document.getElementById("f-max-testimonials");
+        const val = parseInt(input.value, 10);
+        if (isNaN(val) || val < 3 || val > 30) {
+          toast("Valor deve ser um numero inteiro entre 3 e 30.", "error");
+          return;
+        }
+        try {
+          const res = await apiFetch(`${API}/api/testimonials/settings`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ maxDisplay: val }),
+          });
+          if (!res.ok) {
+            toast("Erro ao salvar configuracao de depoimentos.", "error");
+            return;
+          }
+          toast("Configuracao de depoimentos salva!");
+        } catch (err) {
+          toast("Erro ao salvar configuracao de depoimentos.", "error");
+        }
       }
 
       // --- Pricing ---
@@ -2815,62 +2904,126 @@
       }
 
       // --- Testimonials ---
+      let testimonialsMaxDisplay = 9;
+
       async function loadTestimonials() {
-        const res = await apiFetch(`${API}/api/testimonials`);
+        const [res, settingsRes] = await Promise.all([
+          apiFetch(`${API}/api/testimonials?status=all`),
+          apiFetch(`${API}/api/testimonials/settings`),
+        ]);
         if (!res.ok) {
           toast("Erro ao carregar depoimentos.", "error");
           return;
         }
         testimonials = await res.json();
-        renderTestimonials();
+        if (settingsRes.ok) {
+          const settings = await settingsRes.json();
+          testimonialsMaxDisplay = settings.maxDisplay || 9;
+        }
+        const pending = testimonials.filter(t => t.status === 'pending');
+        const approved = testimonials.filter(t => t.status === 'approved');
+        renderPendingTestimonials(pending);
+        renderApprovedTestimonials(approved, testimonialsMaxDisplay);
         updateCounters();
       }
 
-      function renderTestimonials() {
-        const el = document.getElementById("testimonials-list");
-        if (testimonials.length === 0) {
+      function renderPendingTestimonials(pending) {
+        const el = document.getElementById("pending-testimonials-list");
+        const badge = document.getElementById("pending-count-badge");
+
+        if (pending.length > 0) {
+          badge.textContent = pending.length;
+          badge.classList.remove("hidden");
+        } else {
+          badge.classList.add("hidden");
+        }
+
+        if (pending.length === 0) {
           el.innerHTML = `
-      <div class="card flex flex-col items-center justify-center py-16 text-center">
-        <div class="w-16 h-16 rounded-2xl bg-gold/10 flex items-center justify-center mb-4">
-          <svg class="w-8 h-8 text-gold/60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-        </div>
-        <p class="text-gray-400 font-medium mb-1 font-display">Nenhum depoimento ainda</p>
-        <p class="text-gray-600 text-sm mb-5">Adicione depoimentos dos seus clientes</p>
-        <button onclick="openAddTestimonial()" class="btn btn-gold">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
-          Adicionar primeiro depoimento
-        </button>
+      <div class="card flex flex-col items-center justify-center py-10 text-center border-l-4 border-amber-500/30">
+        <p class="text-gray-500 text-sm">Nenhum depoimento aguardando aprovacao</p>
       </div>`;
           return;
         }
-        el.innerHTML = testimonials
-          .map(
-            (t, i) => `
+
+        el.innerHTML = pending.map(t => `
+    <div class="card fade-in border-l-4 border-amber-500">
+      <div class="flex items-start gap-4">
+        <div class="flex-shrink-0 text-amber-400/30 text-4xl font-serif leading-none mt-1">&ldquo;</div>
+        <div class="flex-1 min-w-0">
+          <div class="flex flex-col sm:flex-row items-start justify-between gap-3">
+            <div>
+              <p class="font-semibold text-gray-200">${esc(t.name || 'Anonimo')}</p>
+              ${t.email ? `<p class="text-xs text-gray-500">${esc(t.email)}</p>` : ''}
+              <p class="text-xs text-gray-600 mt-0.5">${t.createdAt ? new Date(t.createdAt).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }) : ''}</p>
+              ${t.deck ? `<span class="badge badge-gold text-[10px] mt-1">${esc(t.deck)}</span>` : ''}
+            </div>
+            <div class="flex gap-2 flex-shrink-0">
+              <button onclick="approveTestimonial('${esc(t.id)}')" class="btn btn-gold text-xs py-1.5">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                Aprovar
+              </button>
+              <button onclick="rejectTestimonial('${esc(t.id)}')" class="btn btn-outline text-xs py-1.5">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                Rejeitar
+              </button>
+              <button onclick="confirmDeleteTestimonial('${esc(t.id)}')" class="btn btn-danger text-xs py-1.5">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                Apagar
+              </button>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 mt-3 italic leading-relaxed">"${esc(t.text)}"</p>
+        </div>
+      </div>
+    </div>
+  `).join("");
+      }
+
+      function renderApprovedTestimonials(approved, maxDisplay) {
+        const el = document.getElementById("approved-testimonials-list");
+        const badge = document.getElementById("approved-count-badge");
+        const warning = document.getElementById("max-display-warning");
+
+        badge.textContent = `${approved.length}/${maxDisplay} no site`;
+        badge.classList.remove("hidden");
+
+        if (approved.length > maxDisplay) {
+          warning.textContent = `Apenas os ${maxDisplay} mais recentes serao exibidos no site`;
+          warning.classList.remove("hidden");
+        } else {
+          warning.classList.add("hidden");
+        }
+
+        if (approved.length === 0) {
+          el.innerHTML = `
+      <div class="card flex flex-col items-center justify-center py-10 text-center">
+        <p class="text-gray-500 text-sm">Nenhum depoimento aprovado ainda</p>
+      </div>`;
+          return;
+        }
+
+        el.innerHTML = approved.map(t => `
     <div class="card fade-in">
       <div class="flex items-start gap-4">
-        <!-- Decorative quote -->
         <div class="flex-shrink-0 text-gold/20 text-4xl font-serif leading-none mt-1">&ldquo;</div>
         <div class="flex-1 min-w-0">
           <div class="flex flex-col sm:flex-row items-start justify-between gap-3">
             <div class="flex items-center gap-3">
               <div class="flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-gold/20 to-gold/5 font-bold text-sm text-gold border border-gold/20">
-                ${esc(t.name.charAt(0).toUpperCase())}
+                ${esc((t.name || 'A').charAt(0).toUpperCase())}
               </div>
               <div>
-                <p class="font-semibold text-gray-200">${esc(t.name)}</p>
-                ${
-                  t.deck
-                    ? `<span class="badge badge-gold text-[10px] mt-0.5">${esc(t.deck)}</span>`
-                    : '<span class="text-xs text-gray-600">Sem deck associado</span>'
-                }
+                <p class="font-semibold text-gray-200">${esc(t.name || 'Anonimo')}</p>
+                ${t.deck ? `<span class="badge badge-gold text-[10px] mt-0.5">${esc(t.deck)}</span>` : '<span class="text-xs text-gray-600">Sem deck associado</span>'}
               </div>
             </div>
             <div class="flex gap-2 flex-shrink-0">
-              <button onclick="openEditTestimonial(${i})" class="btn btn-outline text-xs py-1.5">
+              <button onclick="openEditTestimonial('${esc(t.id)}')" class="btn btn-outline text-xs py-1.5">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                 Editar
               </button>
-              <button onclick="confirmDeleteTestimonial(${i})" class="btn btn-danger text-xs py-1.5">
+              <button onclick="confirmDeleteTestimonial('${esc(t.id)}')" class="btn btn-danger text-xs py-1.5">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
                 Remover
               </button>
@@ -2880,76 +3033,31 @@
         </div>
       </div>
     </div>
-  `,
-          )
-          .join("");
+  `).join("");
       }
 
-      function openAddTestimonial() {
-        const deckOptions = collections
-          .map((c) => `<option value="${esc(c.name)}">${esc(c.name)}</option>`)
-          .join("");
-
-        openModal(
-          "Novo depoimento",
-          `
-    <div class="space-y-4">
-      <div>
-        <label class="text-xs font-medium text-gray-400 mb-1.5 block uppercase tracking-wider">Nome do cliente <span class="text-gold">*</span></label>
-        <input id="f-tname" class="input" placeholder="Ex: Joao Silva" />
-      </div>
-      <div>
-        <label class="text-xs font-medium text-gray-400 mb-1.5 block uppercase tracking-wider">Depoimento <span class="text-gold">*</span></label>
-        <textarea id="f-ttext" class="input" rows="3" placeholder="O que o cliente disse..."></textarea>
-      </div>
-      <div>
-        <label class="text-xs font-medium text-gray-400 mb-1.5 block uppercase tracking-wider">Deck associado</label>
-        <select id="f-tdeck" class="input">
-          <option value="">(nenhum)</option>
-          ${deckOptions}
-        </select>
-      </div>
-      <div class="flex flex-col sm:flex-row justify-end gap-3 pt-3 border-t border-gray-800/60">
-        <button onclick="closeModal()" class="btn btn-outline">Cancelar</button>
-        <button onclick="addTestimonial()" class="btn btn-gold">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
-          Adicionar
-        </button>
-      </div>
-    </div>
-  `,
-        );
-      }
-
-      async function addTestimonial() {
-        const name = document.getElementById("f-tname").value.trim();
-        const text = document.getElementById("f-ttext").value.trim();
-        const deck = document.getElementById("f-tdeck").value;
-
-        if (!name || !text) {
-          toast("Nome e texto sao obrigatorios.", "error");
-          return;
-        }
-
-        const res = await apiFetch(`${API}/api/testimonials`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ name, text, deck }),
-        });
-
+      async function approveTestimonial(id) {
+        const res = await apiFetch(`${API}/api/testimonials/${id}/approve`, { method: "PATCH" });
         if (!res.ok) {
-          const e = await res.json();
-          toast(e.error, "error");
+          toast("Erro ao aprovar depoimento.", "error");
           return;
         }
-
-        closeModal();
-        toast(`Depoimento de "${name}" adicionado!`);
+        toast("Depoimento aprovado!");
         await loadTestimonials();
       }
 
-      function openEditTestimonial(idx) {
-        const t = testimonials[idx];
+      async function rejectTestimonial(id) {
+        const res = await apiFetch(`${API}/api/testimonials/${id}/reject`, { method: "PATCH" });
+        if (!res.ok) {
+          toast("Erro ao rejeitar depoimento.", "error");
+          return;
+        }
+        toast("Depoimento rejeitado.");
+        await loadTestimonials();
+      }
+
+      function openEditTestimonial(id) {
+        const t = testimonials.find(t => t.id === id);
         if (!t) return;
 
         const deckOptions = collections
@@ -2980,7 +3088,7 @@
       </div>
       <div class="flex flex-col sm:flex-row justify-end gap-3 pt-3 border-t border-gray-800/60">
         <button onclick="closeModal()" class="btn btn-outline">Cancelar</button>
-        <button onclick="saveTestimonial(${idx})" class="btn btn-gold">
+        <button onclick="saveTestimonial('${esc(id)}')" class="btn btn-gold">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
           Salvar
         </button>
@@ -2990,12 +3098,12 @@
         );
       }
 
-      async function saveTestimonial(idx) {
+      async function saveTestimonial(id) {
         const name = document.getElementById("f-tname").value.trim();
         const text = document.getElementById("f-ttext").value.trim();
         const deck = document.getElementById("f-tdeck").value;
 
-        const res = await apiFetch(`${API}/api/testimonials/${idx}`, {
+        const res = await apiFetch(`${API}/api/testimonials/${id}`, {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ name, text, deck }),
@@ -3012,18 +3120,18 @@
         await loadTestimonials();
       }
 
-      function confirmDeleteTestimonial(idx) {
-        const t = testimonials[idx];
+      function confirmDeleteTestimonial(id) {
+        const t = testimonials.find(t => t.id === id);
         confirmDialog(
-          `Remover depoimento de "${t?.name}"?`,
+          `Remover depoimento de "${t?.name || 'Anonimo'}"?`,
           "Essa acao nao pode ser desfeita.",
-          () => deleteTestimonial(idx),
+          () => deleteTestimonial(id),
           { confirmText: "Remover", confirmClass: "btn-danger" },
         );
       }
 
-      async function deleteTestimonial(idx) {
-        const res = await apiFetch(`${API}/api/testimonials/${idx}`, { method: "DELETE" });
+      async function deleteTestimonial(id) {
+        const res = await apiFetch(`${API}/api/testimonials/${id}`, { method: "DELETE" });
         if (!res.ok) {
           toast("Erro ao remover depoimento.", "error");
           return;
@@ -3264,7 +3372,7 @@
         try {
           await loadTestimonials();
         } catch (err) {
-          document.getElementById("testimonials-list").innerHTML =
+          document.getElementById("pending-testimonials-list").innerHTML =
             '<div class="card text-center py-8"><p class="text-red-400 mb-3">Erro ao carregar depoimentos</p><button onclick="loadTestimonials()" class="btn btn-outline text-xs">Tentar novamente</button></div>';
         }
         try {

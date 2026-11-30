@@ -20,6 +20,7 @@ import {
 import {
   COLLECTIONS_JSON,
   TESTIMONIALS_JSON,
+  TESTIMONIALS_SETTINGS_JSON,
   SETTINGS_JSON,
   PRICING_JSON,
   COVERS_DIR,
@@ -151,9 +152,13 @@ type Collection = {
 };
 
 type Testimonial = {
+  id: string;
   name: string;
+  email: string;
   text: string;
   deck: string;
+  status: "pending" | "approved" | "rejected";
+  createdAt: string;
 };
 
 type Settings = {
@@ -277,6 +282,91 @@ async function handleRequest(req: Request): Promise<Response> {
         "Set-Cookie": "serafim_session=; Path=/; Max-Age=0",
       },
     });
+  }
+
+  // --- Public API (no auth required) ---
+
+  if (path === "/api/public/testimonials" && method === "POST") {
+    // Allow CORS from any origin for this public endpoint
+    const corsHeaders: Record<string, string> = {
+      "Access-Control-Allow-Origin": req.headers.get("Origin") || "*",
+      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type",
+    };
+
+    let body: { name?: string; email?: string; text?: string };
+    try {
+      body = (await req.json()) as { name?: string; email?: string; text?: string };
+    } catch {
+      return json({ error: "JSON invalido." }, 400, req);
+    }
+
+    // Validate text (required, 10-500 chars)
+    if (!body.text || typeof body.text !== "string" || body.text.trim().length === 0) {
+      return json({ error: "O depoimento deve ter entre 10 e 500 caracteres." }, 400, req);
+    }
+    const trimmedText = body.text.trim();
+    if (trimmedText.length < 10 || trimmedText.length > 500) {
+      return json({ error: "O depoimento deve ter entre 10 e 500 caracteres." }, 400, req);
+    }
+
+    // Validate name (optional, max 100 chars)
+    const name = body.name?.trim() || "Anonimo";
+    if (name.length > 100) {
+      return json({ error: "O nome deve ter no maximo 100 caracteres." }, 400, req);
+    }
+
+    // Validate email (optional, basic format if provided)
+    const email = body.email?.trim() || "";
+    if (email && (!email.includes("@") || !email.includes("."))) {
+      return json({ error: "Formato de email invalido." }, 400, req);
+    }
+
+    // Check for duplicate text
+    type TestimonialEntry = {
+      id?: string;
+      name: string;
+      email?: string;
+      text: string;
+      deck: string;
+      status?: string;
+      createdAt?: string;
+    };
+    const testimonials = readJsonSafe<TestimonialEntry[]>(TESTIMONIALS_JSON, []);
+    if (testimonials.some((t) => t.text === trimmedText)) {
+      return json({ error: "Este depoimento ja foi enviado." }, 400, req);
+    }
+
+    // Create testimonial
+    const testimonial: TestimonialEntry = {
+      id: crypto.randomUUID(),
+      name,
+      email,
+      text: trimmedText,
+      deck: "",
+      status: "pending",
+      createdAt: new Date().toISOString(),
+    };
+
+    testimonials.push(testimonial);
+    writeJson(TESTIMONIALS_JSON, testimonials);
+    gitPersist("Novo depoimento pendente");
+
+    return new Response(
+      JSON.stringify({
+        message:
+          "Depoimento recebido com sucesso! Ele sera analisado pela nossa equipe e, apos aprovacao, aparecera na secao de depoimentos. Obrigado por compartilhar sua experiencia!",
+      }),
+      {
+        status: 201,
+        headers: {
+          "Content-Type": "application/json",
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "DENY",
+          ...corsHeaders,
+        },
+      },
+    );
   }
 
   // --- Auth gate: only protect /admin and /api routes ---
@@ -846,7 +936,16 @@ async function handleRequest(req: Request): Promise<Response> {
   // --- Testimonials API ---
 
   if (path === "/api/testimonials" && method === "GET") {
-    return json(readJson<Testimonial[]>(TESTIMONIALS_JSON), 200, req);
+    const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
+    const statusFilter = url.searchParams.get("status") || "all";
+    if (statusFilter === "all") {
+      return json(testimonials, 200, req);
+    }
+    return json(
+      testimonials.filter((t) => t.status === statusFilter),
+      200,
+      req,
+    );
   }
 
   if (path === "/api/testimonials" && method === "POST") {
@@ -861,19 +960,78 @@ async function handleRequest(req: Request): Promise<Response> {
       return json({ error: "Nome do deck deve ter no maximo 100 caracteres." }, 400, req);
 
     const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
-    const t: Testimonial = { name: body.name, text: body.text, deck: body.deck ?? "" };
+    const t: Testimonial = {
+      id: crypto.randomUUID(),
+      name: body.name,
+      email: body.email ?? "",
+      text: body.text,
+      deck: body.deck ?? "",
+      status: body.status ?? "approved",
+      createdAt: new Date().toISOString(),
+    };
     testimonials.push(t);
     writeJson(TESTIMONIALS_JSON, testimonials);
     gitPersist("Adicionar depoimento");
     return json(t, 201, req);
   }
 
-  const testMatch = path.match(/^\/api\/testimonials\/(\d+)$/);
-  if (testMatch) {
-    const idx = parseInt(testMatch[1]!, 10);
-    const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
+  // Testimonials settings (must come before :id routes)
+  if (path === "/api/testimonials/settings" && method === "GET") {
+    const settings = readJsonSafe<{ maxDisplay: number }>(TESTIMONIALS_SETTINGS_JSON, {
+      maxDisplay: 9,
+    });
+    return json(settings, 200, req);
+  }
 
-    if (idx < 0 || idx >= testimonials.length) return json({ error: "Indice invalido." }, 404, req);
+  if (path === "/api/testimonials/settings" && method === "PUT") {
+    const body = (await req.json()) as { maxDisplay?: unknown };
+    const maxDisplay = body.maxDisplay;
+    if (
+      typeof maxDisplay !== "number" ||
+      !Number.isInteger(maxDisplay) ||
+      maxDisplay < 3 ||
+      maxDisplay > 30
+    ) {
+      return json({ error: "maxDisplay deve ser um numero inteiro entre 3 e 30." }, 400, req);
+    }
+    writeJson(TESTIMONIALS_SETTINGS_JSON, { maxDisplay });
+    gitPersist("Atualizar config depoimentos");
+    return json({ maxDisplay }, 200, req);
+  }
+
+  // Approve / Reject testimonial (must come before generic :id route)
+  const approveMatch = path.match(/^\/api\/testimonials\/([^/]+)\/approve$/);
+  if (approveMatch && method === "PATCH") {
+    const id = approveMatch[1]!;
+    const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
+    const t = testimonials.find((t) => t.id === id);
+    if (!t) return json({ error: "Depoimento nao encontrado." }, 404, req);
+    t.status = "approved";
+    writeJson(TESTIMONIALS_JSON, testimonials);
+    gitPersist("Aprovar depoimento");
+    return json(t, 200, req);
+  }
+
+  const rejectMatch = path.match(/^\/api\/testimonials\/([^/]+)\/reject$/);
+  if (rejectMatch && method === "PATCH") {
+    const id = rejectMatch[1]!;
+    const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
+    const t = testimonials.find((t) => t.id === id);
+    if (!t) return json({ error: "Depoimento nao encontrado." }, 404, req);
+    t.status = "rejected";
+    writeJson(TESTIMONIALS_JSON, testimonials);
+    gitPersist("Rejeitar depoimento");
+    return json(t, 200, req);
+  }
+
+  // Generic testimonial by id (PUT, DELETE)
+  const testMatch = path.match(/^\/api\/testimonials\/([^/]+)$/);
+  if (testMatch) {
+    const id = testMatch[1]!;
+    const testimonials = readJson<Testimonial[]>(TESTIMONIALS_JSON);
+    const idx = testimonials.findIndex((t) => t.id === id);
+
+    if (idx === -1) return json({ error: "Depoimento nao encontrado." }, 404, req);
 
     if (method === "PUT") {
       const body = (await req.json()) as Partial<Testimonial>;
@@ -885,8 +1043,10 @@ async function handleRequest(req: Request): Promise<Response> {
         return json({ error: "Nome do deck deve ter no maximo 100 caracteres." }, 400, req);
       const t = testimonials[idx]!;
       if (body.name !== undefined) t.name = body.name;
+      if (body.email !== undefined) t.email = body.email;
       if (body.text !== undefined) t.text = body.text;
       if (body.deck !== undefined) t.deck = body.deck;
+      if (body.status !== undefined) t.status = body.status;
       writeJson(TESTIMONIALS_JSON, testimonials);
       gitPersist("Editar depoimento");
       return json(t, 200, req);
@@ -1136,11 +1296,17 @@ try {
 
 // Self-heal: detect and repair corrupted JSON files at startup
 {
-  const DATA_FILES = [COLLECTIONS_JSON, TESTIMONIALS_JSON, SETTINGS_JSON];
+  const DATA_FILES = [
+    COLLECTIONS_JSON,
+    TESTIMONIALS_JSON,
+    SETTINGS_JSON,
+    TESTIMONIALS_SETTINGS_JSON,
+  ];
   const DEFAULTS: Record<string, string> = {
     [COLLECTIONS_JSON]: "[]",
     [TESTIMONIALS_JSON]: "[]",
     [SETTINGS_JSON]: '{"whatsappUrl":""}',
+    [TESTIMONIALS_SETTINGS_JSON]: '{"maxDisplay":9}',
   };
 
   for (const filePath of DATA_FILES) {
@@ -1229,6 +1395,44 @@ try {
     writeJson(COLLECTIONS_JSON, cols);
     console.log("[startup] Migrated: added missing tokens[] to collections");
   }
+}
+
+// Migrate testimonials: add id, status, createdAt, email to existing entries
+{
+  const testimonials = readJsonSafe<Record<string, unknown>[]>(TESTIMONIALS_JSON, []);
+  let dirty = false;
+  for (const t of testimonials) {
+    if (!t.id) {
+      t.id = crypto.randomUUID();
+      dirty = true;
+    }
+    if (!t.status) {
+      t.status = "approved";
+      dirty = true;
+    }
+    if (!t.createdAt) {
+      t.createdAt = new Date().toISOString();
+      dirty = true;
+    }
+    if (t.email === undefined) {
+      t.email = "";
+      dirty = true;
+    }
+  }
+  if (dirty) {
+    writeJson(TESTIMONIALS_JSON, testimonials);
+    console.log("[startup] Migrated: added missing fields to testimonials");
+  }
+}
+
+// Ensure testimonials-settings.json exists
+if (!existsSync(TESTIMONIALS_SETTINGS_JSON)) {
+  writeFileSync(
+    TESTIMONIALS_SETTINGS_JSON,
+    JSON.stringify({ maxDisplay: 9 }, null, 2) + "\n",
+    "utf-8",
+  );
+  console.log("[startup] Created testimonials-settings.json");
 }
 
 console.log(`\n  Forja Serafim — Admin Web`);
