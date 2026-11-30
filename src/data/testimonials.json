@@ -7,5 +7,14 @@
     "deck": "",
     "status": "approved",
     "createdAt": "2026-11-30T20:07:09.317Z"
+  },
+  {
+    "id": "ed3cde9e-1214-4cf7-ad9b-4e0d7f94863c",
+    "name": "Douglas Machado Lopes",
+    "email": "",
+    "text": "Material de alta qualidade, atendimento bom.\nEntrega rapida.\n\nRecomendo",
+    "deck": "",
+    "status": "pending",
+    "createdAt": "2026-11-30T20:14:16.990Z"
   }
 ]
