@@ -558,32 +558,32 @@
     "cardCount": 100,
     "tokens": [
       {
-        "image": "/images/tokens/dragon-ball/bird.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/bird.jpg",
         "name": "Bird",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/dragon-ball/copy.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/copy.jpg",
         "name": "Copy",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/dragon-ball/general-blue.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/general-blue.jpg",
         "name": "General Blue",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/dragon-ball/human-soldier.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/human-soldier.jpg",
         "name": "Human Soldier",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/dragon-ball/soldado-zumbi-de-freeza.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/soldado-zumbi-de-freeza.jpg",
         "name": "Soldado zumbi de Freeza",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/dragon-ball/soldados-de-freeza.jpg?v=1796006964000",
+        "image": "/images/tokens/dragon-ball/soldados-de-freeza.jpg",
         "name": "Soldados de Freeza",
         "quantity": 2
       }
