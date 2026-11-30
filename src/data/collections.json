@@ -556,7 +556,38 @@
     "image": "/images/covers/dragon-ball.jpg",
     "description": "Deck temático de Dragon Ball (Comandante Jodah, the Unifier)",
     "cardCount": 100,
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/dragon-ball/bird.jpg",
+        "name": "Bird",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dragon-ball/copy.jpg",
+        "name": "Copy",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dragon-ball/general-blue.jpg",
+        "name": "General Blue",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dragon-ball/human-soldier.jpg",
+        "name": "Human Soldier",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dragon-ball/soldado-zumbi-de-freeza.jpg",
+        "name": "Soldado zumbi de Freeza",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/dragon-ball/soldados-de-freeza.jpg",
+        "name": "Soldados de Freeza",
+        "quantity": 1
+      }
+    ],
     "sampleImages": [
       "/images/decks/dragon-ball/gohan-beast-em-aura-suprema.jpg",
       "/images/decks/dragon-ball/goku-black-rosa-da-ruina.jpg",
