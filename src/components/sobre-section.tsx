@@ -24,22 +24,22 @@ const values = [
   {
     icon: ShieldCheck,
     t: "Qualidade",
-    d: "Revisao de cor e nitidez em cada carta antes do envio.",
+    d: "Revisão de cor e nitidez em cada carta antes do envio.",
   },
   {
     icon: Brush,
     t: "Criatividade",
-    d: "Composicoes autorais inspiradas em universos que amamos.",
+    d: "Composições autorais inspiradas em universos que amamos.",
   },
   {
     icon: Printer,
-    t: "Impressao Premium",
+    t: "Impressão Premium",
     d: "Papel de alta gramatura, acabamento fosco ou foil.",
   },
   {
     icon: HeartHandshake,
     t: "Atendimento Personalizado",
-    d: "Acompanhamento direto do inicio ao envio.",
+    d: "Acompanhamento direto do início ao envio.",
   },
 ];
 
@@ -47,26 +47,26 @@ export function SobreSection() {
   return (
     <section id="sobre" className="mx-auto max-w-7xl px-5 py-16">
       <div className="max-w-3xl">
-        <p className="text-xs uppercase tracking-[0.3em] text-gold">Nossa historia</p>
+        <p className="text-xs uppercase tracking-[0.3em] text-gold">Nossa história</p>
         <h2 className="mt-3 text-3xl sm:text-4xl">Sobre</h2>
 
         <p className="mt-8 font-display text-xl leading-relaxed text-gradient-gold">
-          A Forja Serafim nasceu da paixao por Magic: The Gathering e pelo desejo de transformar
-          cada deck em uma obra de arte unica.
+          A Forja Serafim nasceu da paixão por Magic: The Gathering e pelo desejo de transformar
+          cada deck em uma obra de arte única.
         </p>
 
         <div className="mt-8 space-y-5 text-sm leading-relaxed text-muted-foreground">
           <p>
-            Tudo comecou em mesas de Commander, entre amigos, quando percebemos que um deck conta
-            uma historia — e que essa historia merece uma identidade visual a altura. Passamos a
-            desenhar cartas inspiradas nos universos que moldaram nossa imaginacao: a noite eterna
-            de Castlevania, as armaduras douradas do Zodiaco, os cristais de Final Fantasy e muito
+            Tudo começou em mesas de Commander, entre amigos, quando percebemos que um deck conta
+            uma história — e que essa história merece uma identidade visual à altura. Passamos a
+            desenhar cartas inspiradas nos universos que moldaram nossa imaginação: a noite eterna
+            de Castlevania, as armaduras douradas do Zodíaco, os cristais de Final Fantasy e muito
             mais.
           </p>
           <p>
-            Hoje cada arte passa por composicao manual, tratamento de cor e diagramacao propria
-            antes de ir para a impressao premium. Nada e automatico: da moldura ao tipo de papel,
-            tudo e escolhido para que a carta pareca uma peca de colecao nas suas maos.
+            Hoje cada arte passa por composição manual, tratamento de cor e diagramação própria
+            antes de ir para a impressão premium. Nada é automático: da moldura ao tipo de papel,
+            tudo é escolhido para que a carta pareça uma peça de coleção nas suas mãos.
           </p>
         </div>
       </div>

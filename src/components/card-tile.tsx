@@ -50,7 +50,7 @@ export function CollectionCard({ collection }: { collection: Collection }) {
         >
           <img
             src={cacheBust(images[displayIdx])}
-            alt={`Amostra da colecao ${collection.name}`}
+            alt={`Amostra da coleção ${collection.name}`}
             loading="lazy"
             width={600}
             height={840}

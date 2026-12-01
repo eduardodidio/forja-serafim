@@ -14,8 +14,8 @@
     },
     {
       "id": "deck-tematico",
-      "label": "Deck Tematico Completo",
-      "subtitle": "Voce escolhe o tema; criamos a identidade visual das 100 cartas e dos tokens",
+      "label": "Deck Temático Completo",
+      "subtitle": "Você escolhe o tema; criamos a identidade visual das 100 cartas e dos tokens",
       "icon": "Palette",
       "standardPrice": 500,
       "foilPrice": 600,
@@ -27,7 +27,7 @@
     {
       "id": "cartas-avulsas",
       "label": "Cartas Avulsas",
-      "subtitle": "Minimo de 9 cartas",
+      "subtitle": "Mínimo de 9 cartas",
       "icon": "Layers",
       "standardPrice": 5,
       "foilPrice": 8,
@@ -39,7 +39,7 @@
     {
       "id": "arte-personalizada",
       "label": "Arte Personalizada Avulsa",
-      "subtitle": "A impressao, quando solicitada, e cobrada a parte",
+      "subtitle": "A impressão, quando solicitada, é cobrada à parte",
       "icon": "PenTool",
       "standardPrice": 25,
       "foilPrice": null,
@@ -51,8 +51,8 @@
   ],
   "notes": [
     "Frete pago pelo cliente, na modalidade de envio de sua escolha.",
-    "Consulte a disponibilidade para decks tematicos. As vagas sao limitadas e, em periodos de alta demanda, os pedidos entram em fila de espera.",
-    "Pedidos com caracteristicas ou quantidade de artes especiais recebem orcamento individual."
+    "Consulte a disponibilidade para decks temáticos. As vagas são limitadas e, em períodos de alta demanda, os pedidos entram em fila de espera.",
+    "Pedidos com características ou quantidade de artes especiais recebem orçamento individual."
   ],
   "shippingRegions": [
     {

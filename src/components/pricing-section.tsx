@@ -84,13 +84,13 @@ export function PricingSection() {
                   <p className="text-2xl font-display">
                     {formatPrice(product.standardPrice, product.unit)}
                   </p>
-                  <p className="text-xs text-muted-foreground">Padrao</p>
+                  <p className="text-xs text-muted-foreground">Padrão</p>
                   {product.foilPrice !== null && (
                     <div className="mt-2">
                       <p className="text-lg font-display text-gold">
                         {formatPrice(product.foilPrice, product.unit)}
                       </p>
-                      <p className="text-xs text-muted-foreground">Foil holografico</p>
+                      <p className="text-xs text-muted-foreground">Foil holográfico</p>
                     </div>
                   )}
                 </div>
@@ -117,12 +117,12 @@ export function PricingSection() {
       {/* CTA */}
       <div className="mt-10 text-center">
         <a
-          href={whatsappLink("Ola! Vi os valores no site e gostaria de fazer um pedido.")}
+          href={whatsappLink("Olá! Vi os valores no site e gostaria de fazer um pedido.")}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-7 py-3.5 text-sm font-medium transition-colors hover:border-gold/60 hover:text-gold"
         >
-          <WhatsAppIcon className="size-4 text-[#25D366]" /> Faca seu pedido
+          <WhatsAppIcon className="size-4 text-[#25D366]" /> Faça seu pedido
         </a>
       </div>
     </section>

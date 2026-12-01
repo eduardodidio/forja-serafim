@@ -7,7 +7,7 @@ import { whatsappLink } from "@/lib/store-data";
 
 const navLinks = [
   { href: "/#home", label: "Home" },
-  { href: "/#colecoes", label: "Colecoes" },
+  { href: "/#colecoes", label: "Coleções" },
   { href: "/#sobre", label: "Sobre" },
   { href: "/#valores", label: "Valores" },
   { href: "/#depoimentos", label: "Depoimentos" },
@@ -84,7 +84,7 @@ export function SiteHeader() {
           </button>
           <a
             href={whatsappLink(
-              "Ola! Vim pelo site da Forja Serafim e tenho interesse em proxies full art.",
+              "Olá! Vim pelo site da Forja Serafim e tenho interesse em proxies full art.",
             )}
             target="_blank"
             rel="noopener noreferrer"

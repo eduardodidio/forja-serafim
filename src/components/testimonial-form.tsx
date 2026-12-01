@@ -39,7 +39,7 @@ export function TestimonialForm() {
       return;
     }
     if (!validateEmail(email.trim())) {
-      setErrorMsg("Por favor, insira um email valido.");
+      setErrorMsg("Por favor, insira um email válido.");
       return;
     }
 
@@ -70,7 +70,7 @@ export function TestimonialForm() {
     } catch (err) {
       setFormState("error");
       if (err instanceof DOMException && err.name === "AbortError") {
-        setErrorMsg("A requisicao demorou muito. Tente novamente.");
+        setErrorMsg("A requisição demorou muito. Tente novamente.");
       } else if (err instanceof Error) {
         setErrorMsg(err.message);
       } else {
@@ -85,8 +85,8 @@ export function TestimonialForm() {
         <CheckCircle className="mx-auto size-10 text-gold" />
         <p className="mt-4 text-lg font-display text-gold">Depoimento recebido com sucesso!</p>
         <p className="mt-2 max-w-lg mx-auto text-sm leading-relaxed text-muted-foreground">
-          Ele sera analisado pela nossa equipe e, apos aprovacao, aparecera na secao de depoimentos.
-          Obrigado por compartilhar sua experiencia!
+          Ele será analisado pela nossa equipe e, após aprovação, aparecerá na seção de depoimentos.
+          Obrigado por compartilhar sua experiência!
         </p>
       </div>
     );
@@ -96,7 +96,7 @@ export function TestimonialForm() {
     <div className="mt-12 surface-card p-8">
       <h3 className="text-xl font-display">Deixe seu depoimento</h3>
       <p className="mt-1 text-sm text-muted-foreground">
-        Compartilhe sua experiencia com a Forja Serafim
+        Compartilhe sua experiência com a Forja Serafim
       </p>
 
       <form onSubmit={handleSubmit} className="mt-6 space-y-4">
@@ -142,12 +142,12 @@ export function TestimonialForm() {
             onChange={(e) => setText(e.target.value)}
             rows={4}
             maxLength={500}
-            placeholder="Conte sua experiencia..."
+            placeholder="Conte sua experiência..."
             className="mt-1.5 w-full resize-none rounded-xl border border-border bg-background px-4 py-3 text-sm leading-relaxed outline-none transition-colors focus:border-gold/60"
           />
           <p className="mt-1 text-xs text-muted-foreground/60">
             {text.trim().length < 10
-              ? `Minimo 10 caracteres (${text.trim().length}/10)`
+              ? `Mínimo 10 caracteres (${text.trim().length}/10)`
               : `${text.trim().length} caracteres`}
           </p>
         </div>

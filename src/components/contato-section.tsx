@@ -28,14 +28,14 @@ export function ContatoSection() {
       <p className="text-xs uppercase tracking-[0.3em] text-gold">Fale conosco</p>
       <h2 className="mt-3 text-3xl sm:text-4xl">Contato</h2>
       <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-        A forma mais rapida de falar com a gente e pelo WhatsApp. Respondemos em ate 24 horas.
+        A forma mais rápida de falar com a gente é pelo WhatsApp. Respondemos em até 24 horas.
       </p>
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         <Reveal delay={0}>
           <a
             href={whatsappLink(
-              "Ola! Vim pela pagina de contato do site e gostaria de falar sobre proxies full art.",
+              "Olá! Vim pela página de contato do site e gostaria de falar sobre proxies full art.",
             )}
             target="_blank"
             rel="noopener noreferrer"

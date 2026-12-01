@@ -3,7 +3,7 @@ import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { whatsappLink } from "@/lib/store-data";
 
 export const DISCLAIMER =
-  "Este projeto nao e afiliado a Wizards of the Coast. Magic: The Gathering e seus respectivos nomes sao marcas registradas de seus proprietarios. As proxies produzidas destinam-se exclusivamente ao uso casual, colecionismo e personalizacao artistica, nao sendo validas para torneios oficiais.";
+  "Este projeto não é afiliado à Wizards of the Coast. Magic: The Gathering e seus respectivos nomes são marcas registradas de seus proprietários. As proxies produzidas destinam-se exclusivamente ao uso casual, colecionismo e personalização artística, não sendo válidas para torneios oficiais.";
 
 export function SiteFooter() {
   return (
@@ -14,11 +14,11 @@ export function SiteFooter() {
             Forja Serafim
           </p>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-            Proxies full art feitas a mao para jogadores casuais, Commander e colecionadores.
+            Proxies full art feitas à mão para jogadores casuais, Commander e colecionadores.
           </p>
           <div className="mt-5 flex gap-3">
             <a
-              href={whatsappLink("Ola! Vim pelo site da Forja Serafim.")}
+              href={whatsappLink("Olá! Vim pelo site da Forja Serafim.")}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-gold/60 hover:text-gold"
@@ -42,7 +42,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             {[
               { href: "/#home", label: "Home" },
-              { href: "/#colecoes", label: "Colecoes" },
+              { href: "/#colecoes", label: "Coleções" },
               { href: "/#sobre", label: "Sobre" },
               { href: "/#valores", label: "Valores" },
               { href: "/#depoimentos", label: "Depoimentos" },
@@ -62,7 +62,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             <li>
               <a
-                href={whatsappLink("Ola! Vim pelo site da Forja Serafim.")}
+                href={whatsappLink("Olá! Vim pelo site da Forja Serafim.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-gold"

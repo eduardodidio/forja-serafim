@@ -178,7 +178,7 @@ export function TestimonialsCarousel({ testimonials }: Props) {
             <button
               key={i}
               onClick={() => goToPage(i)}
-              aria-label={`Ir para pagina ${i + 1}`}
+              aria-label={`Ir para página ${i + 1}`}
               className={`size-2.5 rounded-full transition-colors duration-300 ${
                 i === currentPage ? "bg-gold" : "bg-gold/30 hover:bg-gold/50"
               }`}

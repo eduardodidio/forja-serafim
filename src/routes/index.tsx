@@ -92,11 +92,11 @@ function Home() {
               href="#colecoes"
               className="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-medium text-primary-foreground transition-transform hover:scale-[1.03]"
             >
-              Ver Colecoes <ArrowRight className="size-4" />
+              Ver Coleções <ArrowRight className="size-4" />
             </a>
             <a
               href={whatsappLink(
-                "Ola! Vim pelo site da Forja Serafim e gostaria de saber mais sobre as proxies full art.",
+                "Olá! Vim pelo site da Forja Serafim e gostaria de saber mais sobre as proxies full art.",
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -115,27 +115,27 @@ function Home() {
             {
               icon: Brush,
               t: "Arte personalizada",
-              d: "Escolha o tema e nos criamos o design exclusivo para o seu deck.",
+              d: "Escolha o tema e nós criamos o design exclusivo para o seu deck.",
             },
             {
               icon: Package,
-              t: "Impressao premium",
+              t: "Impressão premium",
               d: "Papel de alta gramatura e acabamento fosco.",
             },
             {
               icon: Star,
               t: "Acabamento foil",
-              d: "Brilho holografico que transforma cada carta numa joia — o impacto visual na mesa e incomparavel.",
+              d: "Brilho holográfico que transforma cada carta numa joia — o impacto visual na mesa é incomparável.",
             },
             {
               icon: Sparkles,
-              t: "Decks tematicos",
+              t: "Decks temáticos",
               d: "Universos inteiros aplicados ao seu commander.",
             },
             {
               icon: Gem,
               t: "Realize o deck dos seus sonhos",
-              d: "De Black Lotus a dual lands — imprima as cartas mais iconicas do Magic em alta fidelidade, sem pesar no bolso.",
+              d: "De Black Lotus a dual lands — imprima as cartas mais icônicas do Magic em alta fidelidade, sem pesar no bolso.",
             },
           ].map(({ icon: Icon, t, d }, i) => (
             <Reveal key={t} delay={i * 100}>
@@ -153,7 +153,7 @@ function Home() {
       <section id="colecoes" className="mx-auto max-w-7xl px-5 py-10">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-gold">Colecoes</p>
+            <p className="text-xs uppercase tracking-[0.3em] text-gold">Coleções</p>
             <h2 className="mt-3 text-3xl sm:text-4xl">Universos em papel</h2>
           </div>
           <a
@@ -207,7 +207,7 @@ function Home() {
             </div>
             <a
               href={whatsappLink(
-                "Ola! Vim pelo site e quero encomendar um deck de proxies full art. Pode me ajudar?",
+                "Olá! Vim pelo site e quero encomendar um deck de proxies full art. Pode me ajudar?",
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -245,10 +245,10 @@ function DeckListSection() {
             <ClipboardPaste className="size-5 text-gold" />
             <p className="text-xs uppercase tracking-[0.3em] text-gold">Escolha seu deck proxy</p>
           </div>
-          <h2 className="mt-4 text-3xl sm:text-4xl">Cole a lista, nos imprimimos pra voce</h2>
+          <h2 className="mt-4 text-3xl sm:text-4xl">Cole a lista, nós imprimimos pra você</h2>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            Ja tem sua lista pronta? Cole aqui no formato padrao (1x Card Name) e envie direto pelo
-            WhatsApp. Nos cuidamos da arte e da impressao.
+            Já tem sua lista pronta? Cole aqui no formato padrão (1x Card Name) e envie direto pelo
+            WhatsApp. Nós cuidamos da arte e da impressão.
           </p>
 
           <div className="mt-8 space-y-4">
@@ -271,14 +271,14 @@ function DeckListSection() {
                 </li>
                 <li className="flex gap-2">
                   <span className="font-display text-gold">4.</span>
-                  Combinamos arte, tema e prazo com voce
+                  Combinamos arte, tema e prazo com você
                 </li>
               </ol>
             </div>
 
             <p className="text-xs text-muted-foreground/60">
               Formatos aceitos: Moxfield export, MTGO format, texto simples (1x Nome da Carta).
-              Tambem aceitamos links do Moxfield ou Archidekt direto.
+              Também aceitamos links do Moxfield ou Archidekt direto.
             </p>
           </div>
         </div>
@@ -323,9 +323,9 @@ function ThemeBuilderSection() {
     const parts = [
       `Oi! Quero encomendar um deck personalizado.`,
       commander && `Comandante: ${commander}`,
-      archetype && `Arquetipo: ${archetype}`,
+      archetype && `Arquétipo: ${archetype}`,
       theme && `Tema desejado: ${theme}`,
-      notes && `Observacoes: ${notes}`,
+      notes && `Observações: ${notes}`,
     ].filter(Boolean);
     const msg = encodeURIComponent(parts.join("\n"));
     window.open(`${WHATSAPP_URL}?text=${msg}`, "_blank");
@@ -343,11 +343,11 @@ function ThemeBuilderSection() {
             <p className="text-xs uppercase tracking-[0.3em] text-gold">Deck personalizado</p>
           </div>
           <h2 className="mt-4 text-3xl leading-tight sm:text-4xl">
-            Voce escolhe o tema, nos fazemos acontecer
+            Você escolhe o tema, nós fazemos acontecer
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            Quer um deck inteiro de Senhor dos Aneis? Ou um Commander de Zelda? Conte pra gente qual
-            e a vibe e nos criamos a arte completa.
+            Quer um deck inteiro de Senhor dos Anéis? Ou um Commander de Zelda? Conte pra gente qual
+            é a vibe e nós criamos a arte completa.
           </p>
           <div className="mt-6">
             <img
@@ -375,7 +375,7 @@ function ThemeBuilderSection() {
 
           <div>
             <label htmlFor="archetype" className="text-sm font-medium text-muted-foreground">
-              Arquetipo do deck
+              Arquétipo do deck
             </label>
             <select
               id="archetype"
@@ -406,21 +406,21 @@ function ThemeBuilderSection() {
               id="theme"
               value={theme}
               onChange={(e) => setTheme(e.target.value)}
-              placeholder="Ex: Castlevania, Senhor dos Aneis, Cyberpunk, Zelda..."
+              placeholder="Ex: Castlevania, Senhor dos Anéis, Cyberpunk, Zelda..."
               className="mt-1.5 w-full rounded-xl border border-border bg-background px-4 py-3 text-sm outline-none transition-colors focus:border-gold/60"
             />
           </div>
 
           <div>
             <label htmlFor="notes" className="text-sm font-medium text-muted-foreground">
-              Observacoes (opcional)
+              Observações (opcional)
             </label>
             <textarea
               id="notes"
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               rows={3}
-              placeholder="Preferencias de cor, estilo de arte, referencias..."
+              placeholder="Preferências de cor, estilo de arte, referências..."
               className="mt-1.5 w-full resize-none rounded-xl border border-border bg-background px-4 py-3 text-sm outline-none transition-colors focus:border-gold/60"
             />
           </div>
@@ -430,7 +430,7 @@ function ThemeBuilderSection() {
             disabled={!canSend}
             className="w-full inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-7 py-3.5 text-sm font-medium transition-colors hover:border-gold/60 hover:text-gold disabled:opacity-40 disabled:cursor-not-allowed"
           >
-            <WhatsAppIcon className="size-4 text-[#25D366]" /> Solicitar orcamento via WhatsApp
+            <WhatsAppIcon className="size-4 text-[#25D366]" /> Solicitar orçamento via WhatsApp
           </button>
         </div>
       </div>

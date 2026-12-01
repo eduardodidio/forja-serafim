@@ -74,7 +74,7 @@ export function ShippingSimulator() {
   const handleCalculate = async () => {
     const digits = cep.replace(/\D/g, "");
     if (digits.length !== 8) {
-      setError("Digite um CEP valido com 8 digitos.");
+      setError("Digite um CEP válido com 8 dígitos.");
       return;
     }
 
@@ -93,7 +93,7 @@ export function ShippingSimulator() {
       const data: ViaCepResponse = await res.json();
 
       if (data.erro) {
-        setError("CEP nao encontrado. Selecione sua regiao abaixo.");
+        setError("CEP não encontrado. Selecione sua região abaixo.");
         setLoading(false);
         return;
       }
@@ -103,10 +103,10 @@ export function ShippingSimulator() {
       if (regionResult) {
         setResult(regionResult);
       } else {
-        setError("Regiao nao encontrada. Selecione manualmente abaixo.");
+        setError("Região não encontrada. Selecione manualmente abaixo.");
       }
     } catch {
-      setError("Nao foi possivel consultar o CEP. Selecione sua regiao abaixo.");
+      setError("Não foi possível consultar o CEP. Selecione sua região abaixo.");
     } finally {
       setLoading(false);
     }
@@ -194,7 +194,7 @@ export function ShippingSimulator() {
                     htmlFor="region-select"
                     className="text-sm font-medium text-muted-foreground"
                   >
-                    Selecione sua regiao
+                    Selecione sua região
                   </label>
                   <select
                     id="region-select"
@@ -225,7 +225,7 @@ export function ShippingSimulator() {
                     <div>
                       <p className="text-sm font-medium">PAC</p>
                       <p className="text-lg font-display">R$ {result.pacPrice}</p>
-                      <p className="text-xs text-muted-foreground">{result.pacDays} dias uteis</p>
+                      <p className="text-xs text-muted-foreground">{result.pacDays} dias úteis</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3 rounded-lg border border-border/30 p-4">
@@ -233,12 +233,12 @@ export function ShippingSimulator() {
                     <div>
                       <p className="text-sm font-medium">SEDEX</p>
                       <p className="text-lg font-display text-gold">R$ {result.sedexPrice}</p>
-                      <p className="text-xs text-muted-foreground">{result.sedexDays} dias uteis</p>
+                      <p className="text-xs text-muted-foreground">{result.sedexDays} dias úteis</p>
                     </div>
                   </div>
                 </div>
                 <p className="text-[11px] text-muted-foreground/50">
-                  Valores estimados. O frete final e confirmado no momento do pedido.
+                  Valores estimados. O frete final é confirmado no momento do pedido.
                 </p>
               </div>
             )}
@@ -248,13 +248,13 @@ export function ShippingSimulator() {
         {/* Tabela de frete por regiao */}
         <div className="mt-8">
           <p className="mb-4 text-xs uppercase tracking-[0.2em] text-gold">
-            Tabela de frete por regiao
+            Tabela de frete por região
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-border/50 text-left text-xs uppercase tracking-wider text-muted-foreground">
-                  <th className="pb-3 pr-4 font-medium">Regiao</th>
+                  <th className="pb-3 pr-4 font-medium">Região</th>
                   <th className="pb-3 pr-4 font-medium">PAC</th>
                   <th className="pb-3 pr-4 font-medium">Prazo PAC</th>
                   <th className="pb-3 pr-4 font-medium">SEDEX</th>

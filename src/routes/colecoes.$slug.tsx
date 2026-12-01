@@ -61,7 +61,7 @@ function CollectionPage() {
   const productJsonLd = getProductJsonLd(slug);
   const breadcrumbJsonLd = getBreadcrumbJsonLd([
     { name: "Home", url: SITE.URL },
-    { name: "Colecoes", url: `${SITE.URL}/colecoes` },
+    { name: "Coleções", url: `${SITE.URL}/colecoes` },
     { name: collection.name, url: `${SITE.URL}/colecoes/${slug}` },
   ]);
 
@@ -83,7 +83,7 @@ function CollectionPage() {
       <section className="relative overflow-hidden border-b border-border/70">
         <img
           src={cacheBust(collection.image)}
-          alt={`Colecao ${collection.name}`}
+          alt={`Coleção ${collection.name}`}
           width={900}
           height={1200}
           className="absolute inset-0 size-full object-cover opacity-40"
@@ -91,7 +91,7 @@ function CollectionPage() {
         <div className="veil absolute inset-0" />
         <div className="relative mx-auto max-w-7xl px-5 pb-14 pt-20">
           <Link to="/colecoes" className="text-xs uppercase tracking-[0.25em] text-gold">
-            &larr; Colecoes
+            &larr; Coleções
           </Link>
           <h1 className="mt-5 text-4xl sm:text-6xl">{collection.name}</h1>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
@@ -107,7 +107,7 @@ function CollectionPage() {
         {collection.sampleImages.length > 0 && (
           <div className="mb-12">
             <h2 className="mb-6 text-2xl">Amostra do deck</h2>
-            <Lightbox images={bustedSampleImages} alt={`Amostra da colecao ${collection.name}`}>
+            <Lightbox images={bustedSampleImages} alt={`Amostra da coleção ${collection.name}`}>
               {(openLightbox) => (
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {bustedSampleImages.map((img, i) => (
@@ -118,7 +118,7 @@ function CollectionPage() {
                       >
                         <img
                           src={img}
-                          alt={`Amostra ${i + 1} da colecao ${collection.name}`}
+                          alt={`Amostra ${i + 1} da coleção ${collection.name}`}
                           loading="lazy"
                           width={600}
                           height={840}
@@ -169,7 +169,7 @@ function CollectionPage() {
           <div className="mb-12 space-y-6">
             {collection.deckcheckUrl && (
               <div className="surface-card p-6">
-                <p className="text-xs uppercase tracking-[0.2em] text-gold">Deck referencia</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-gold">Deck referência</p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Confira a lista completa de cartas deste deck no DeckCheck antes de encomendar.
                 </p>
@@ -179,7 +179,7 @@ function CollectionPage() {
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm transition-colors hover:border-gold/60 hover:text-gold"
                 >
-                  <ExternalLink className="size-4" /> Confira o deck referencia aqui
+                  <ExternalLink className="size-4" /> Confira o deck referência aqui
                 </a>
               </div>
             )}
@@ -199,7 +199,7 @@ function CollectionPage() {
               <div className="surface-card p-6">
                 <p className="text-xs uppercase tracking-[0.2em] text-gold">Manual do deck</p>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Baixe o guia completo com estrategias, combos e dicas de como pilotar este deck.
+                  Baixe o guia completo com estratégias, combos e dicas de como pilotar este deck.
                 </p>
                 <a
                   href={collection.manualUrl}
@@ -216,7 +216,7 @@ function CollectionPage() {
 
         {collection.videoUrl && (
           <div className="mb-12">
-            <h2 className="mb-6 text-2xl">Veja o deck em acao</h2>
+            <h2 className="mb-6 text-2xl">Veja o deck em ação</h2>
             <div className="overflow-hidden rounded-lg border border-border/50">
               <video
                 src={collection.videoUrl}
@@ -227,11 +227,11 @@ function CollectionPage() {
                 className="w-full"
                 playsInline
               >
-                Seu navegador nao suporta o elemento de video.
+                Seu navegador não suporta o elemento de vídeo.
               </video>
             </div>
             <p className="mt-3 text-xs text-muted-foreground/60">
-              Video demonstrativo — qualidade real das cartas pode variar.
+              Vídeo demonstrativo — qualidade real das cartas pode variar.
             </p>
           </div>
         )}
@@ -241,7 +241,7 @@ function CollectionPage() {
             <h2 className="text-2xl sm:text-3xl">Quer esse deck?</h2>
             <p className="mt-2 max-w-xl text-sm text-muted-foreground">
               Fale com a gente pelo WhatsApp para encomendar este deck completo ou tirar qualquer
-              duvida.
+              dúvida.
             </p>
           </div>
           <a

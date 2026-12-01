@@ -30,26 +30,26 @@ function NotFoundComponent() {
         <div className="mb-6 text-6xl text-gold/30">&#9733;</div>
         <h1 className="font-display text-7xl font-bold text-gold">404</h1>
         <h2 className="mt-4 text-xl font-semibold text-foreground">
-          Esta carta nao esta no seu deck
+          Esta carta não está no seu deck
         </h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          A pagina que voce procura nao existe ou foi removida.
+          A página que você procura não existe ou foi removida.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Link
             to="/colecoes"
             className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-medium text-primary-foreground transition-transform hover:scale-[1.03]"
           >
-            Ver colecoes
+            Ver coleções
           </Link>
           <Link
             to="/"
             className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition-colors hover:border-gold/60 hover:text-gold"
           >
-            Voltar ao inicio
+            Voltar ao início
           </Link>
           <a
-            href={whatsappLink("Ola! Tentei acessar uma pagina que nao existe no site.")}
+            href={whatsappLink("Olá! Tentei acessar uma página que não existe no site.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition-colors hover:border-gold/60 hover:text-gold"
