@@ -295,62 +295,62 @@
     "cardCount": 100,
     "tokens": [
       {
-        "image": "/images/tokens/paraiso-celestial/ajani-s-pridemate-token.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/ajani-s-pridemate-token.jpg",
         "name": "Ajani's Pridemate Token",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/angel-soldier-token-1-1-copia.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/angel-soldier-token-1-1-copia.jpg",
         "name": "Angel Soldier Token 1-1 - Copia",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/angel-token-3-3.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/angel-token-3-3.jpg",
         "name": "Angel Token 3-3",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/angel-token-4-4.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/angel-token-4-4.jpg",
         "name": "Angel Token 4-4",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-1-1-02-copia.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-1-1-02-copia.jpg",
         "name": "Angel Token Vigilance 1-1 02 - Copia",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-4-4-02-copia.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-4-4-02-copia.jpg",
         "name": "Angel Token Vigilance 4-4 02 - Copia",
         "quantity": 4
       },
       {
-        "image": "/images/tokens/paraiso-celestial/copy-anjos-token.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/copy-anjos-token.jpg",
         "name": "Copy Anjos Token",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/creature-token-spirit-1-1-flying-copia.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/creature-token-spirit-1-1-flying-copia.jpg",
         "name": "Creature token Spirit 1-1 Flying - Copia",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/horadrim-token-2-2.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/horadrim-token-2-2.jpg",
         "name": "Horadrim Token 2-2",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/paraiso-celestial/monarca.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/monarca.jpg",
         "name": "Monarca",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/paraiso-celestial/tesouro-token.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/tesouro-token.jpg",
         "name": "Tesouro Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/paraiso-celestial/token-bird-1-1-copia.jpg?v=1797957183000",
+        "image": "/images/tokens/paraiso-celestial/token-bird-1-1-copia.jpg",
         "name": "Token Bird 1-1 - Copia",
         "quantity": 2
       }
@@ -377,42 +377,42 @@
     "cardCount": 100,
     "tokens": [
       {
-        "image": "/images/tokens/conflito-eterno/blood-token.jpg",
+        "image": "/images/tokens/conflito-eterno/blood-token.jpg?v=1797957396000",
         "name": "Blood Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/copy-token.jpg",
+        "image": "/images/tokens/conflito-eterno/copy-token.jpg?v=1797957396000",
         "name": "Copy Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/elephant-3-3-token.jpg",
+        "image": "/images/tokens/conflito-eterno/elephant-3-3-token.jpg?v=1797957396000",
         "name": "Elephant 3-3 Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/fearie-dragon-fly-token-1-1.jpg",
+        "image": "/images/tokens/conflito-eterno/fearie-dragon-fly-token-1-1.jpg?v=1797957396000",
         "name": "Fearie Dragon Fly Token 1-1",
-        "quantity": 1
+        "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/shapeshifter-token.jpg",
+        "image": "/images/tokens/conflito-eterno/shapeshifter-token.jpg?v=1797957396000",
         "name": "Shapeshifter Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/treasure-token.jpg",
+        "image": "/images/tokens/conflito-eterno/treasure-token.jpg?v=1797957396000",
         "name": "Treasure Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/wraith-token.jpg",
+        "image": "/images/tokens/conflito-eterno/wraith-token.jpg?v=1797957396000",
         "name": "Wraith Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/zombie-token.jpg",
+        "image": "/images/tokens/conflito-eterno/zombie-token.jpg?v=1797957396000",
         "name": "Zombie Token",
         "quantity": 1
       }
