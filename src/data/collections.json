@@ -660,7 +660,14 @@
     "image": "/images/covers/demon-slayer.jpg",
     "description": "Deck temático de Demon Slayer",
     "cardCount": 116,
-    "sampleImages": [],
+    "sampleImages": [
+      "/images/decks/demon-slayer/kagaya-ubuyashiki-sob-as-glicinias.jpg",
+      "/images/decks/demon-slayer/annie-joins-up.jpg",
+      "/images/decks/demon-slayer/motor-litoforme.jpg",
+      "/images/decks/demon-slayer/raffine-s-tower.jpg",
+      "/images/decks/demon-slayer/raiyuu-storm-s-edge.jpg",
+      "/images/decks/demon-slayer/tita-do-tumulo.jpg"
+    ],
     "tokens": [],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/fZ9D2ut_0sYB",
