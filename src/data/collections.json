@@ -668,7 +668,48 @@
       "/images/decks/demon-slayer/raiyuu-storm-s-edge.jpg",
       "/images/decks/demon-slayer/tita-do-tumulo.jpg"
     ],
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/demon-slayer/beast-3-3.jpg",
+        "name": "Beast 3-3",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/copy.jpg",
+        "name": "Copy",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/demon-slayer/elefante-3-3.jpg",
+        "name": "Elefante 3-3",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/demon-slayer/goblin-1-1.jpg",
+        "name": "Goblin 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/humano-1-1.jpg",
+        "name": "Humano 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/humano-soldado-1-1.jpg",
+        "name": "Humano Soldado 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/tesouro.jpg",
+        "name": "Tesouro",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/demon-slayer/zumbi-2-2.jpg",
+        "name": "Zumbi 2-2",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/fZ9D2ut_0sYB",
     "manualUrl": "",
