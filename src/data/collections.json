@@ -782,7 +782,23 @@
       "/images/decks/yu-gi-oh/gargula-esqueletica-sob-a-lua-sombria.jpg",
       "/images/decks/yu-gi-oh/exodia-necross-a-grande-distorcao.jpg"
     ],
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/yu-gi-oh/token-copy.jpg",
+        "name": "Token Copy",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/yu-gi-oh/token-passaro.jpg",
+        "name": "Token Passaro",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/yu-gi-oh/token-tesouro.jpg",
+        "name": "Token Tesouro",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/8BeBmcg5CaJh",
     "manualUrl": "",
