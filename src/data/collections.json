@@ -670,44 +670,44 @@
     ],
     "tokens": [
       {
-        "image": "/images/tokens/demon-slayer/beast-3-3.jpg",
+        "image": "/images/tokens/demon-slayer/beast-3-3.jpg?v=1797956471983",
         "name": "Beast 3-3",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/demon-slayer/copy.jpg",
+        "image": "/images/tokens/demon-slayer/copy.jpg?v=1797956472491",
         "name": "Copy",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/demon-slayer/elefante-3-3.jpg",
+        "image": "/images/tokens/demon-slayer/elefante-3-3.jpg?v=1797956473205",
         "name": "Elefante 3-3",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/demon-slayer/goblin-1-1.jpg",
+        "image": "/images/tokens/demon-slayer/goblin-1-1.jpg?v=1797956473900",
         "name": "Goblin 1-1",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/demon-slayer/humano-1-1.jpg",
+        "image": "/images/tokens/demon-slayer/humano-1-1.jpg?v=1797956474490",
         "name": "Humano 1-1",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/demon-slayer/humano-soldado-1-1.jpg",
+        "image": "/images/tokens/demon-slayer/humano-soldado-1-1.jpg?v=1797956474993",
         "name": "Humano Soldado 1-1",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/demon-slayer/tesouro.jpg",
+        "image": "/images/tokens/demon-slayer/tesouro.jpg?v=1797956475582",
         "name": "Tesouro",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/demon-slayer/zumbi-2-2.jpg",
+        "image": "/images/tokens/demon-slayer/zumbi-2-2.jpg?v=1797956476088",
         "name": "Zumbi 2-2",
-        "quantity": 1
+        "quantity": 2
       }
     ],
     "moxfieldUrl": "",
