@@ -819,7 +819,28 @@
       "/images/decks/personalizados/rootha-mastering-the-moment.jpg",
       "/images/decks/personalizados/the-ur-dragon.jpg"
     ],
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/personalizados/ganax-astral-hunter.jpg",
+        "name": "Ganax, Astral Hunter",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/lathliss-dragon-queen.jpg",
+        "name": "Lathliss, Dragon Queen",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/sauron-the-dark-lord.jpg",
+        "name": "Sauron, the Dark Lord",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/zur-the-enchanter.jpg",
+        "name": "Zur the Enchanter",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "",
     "manualUrl": "",
