@@ -812,11 +812,12 @@
     "description": "Você também pode se tornar uma lenda em Magic: The Gathering!  Transformamos você, seus amigos, familiares, animais de estimação e momentos especiais em cartas personalizadas com artes premium full art.  Escolha uma carta, envie suas referências e deixe a Forja Serafim transformar sua ideia em realidade. Seja para presentear alguém, surpreender seu grupo de Commander ou eternizar uma memória, criamos uma carta com a sua identidade.",
     "cardCount": 100,
     "sampleImages": [
-      "/images/decks/personalizados/arabella-abandoned-doll.jpg",
-      "/images/decks/personalizados/derevi-empyrial-tactician.jpg",
-      "/images/decks/personalizados/giada-font-of-hope.jpg",
-      "/images/decks/personalizados/minsc-boo-timeless-heroes.jpg",
-      "/images/decks/personalizados/the-ur-dragon.jpg"
+      "/images/decks/personalizados/arabella-abandoned-doll.jpg?v=1797963485000",
+      "/images/decks/personalizados/derevi-empyrial-tactician.jpg?v=1797963485000",
+      "/images/decks/personalizados/giada-font-of-hope.jpg?v=1797963485000",
+      "/images/decks/personalizados/minsc-boo-timeless-heroes.jpg?v=1797963485000",
+      "/images/decks/personalizados/the-ur-dragon.jpg?v=1797963485000",
+      "/images/decks/personalizados/mylena-duquesa-do-esplendor.jpg"
     ],
     "tokens": [
       {
