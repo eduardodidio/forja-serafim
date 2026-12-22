@@ -774,7 +774,14 @@
     "image": "/images/covers/yu-gi-oh.jpg",
     "description": "Reviva o universo de Yu-Gi-Oh! com duelistas e monstros lendários em artes personalizadas full art.  Comandante: Braids, Conjurer Adept. Estilo: Controle / Group Hug / Big Mana. Cores: Mono Blue (azul).  Braids permite que todos os jogadores coloquem criaturas, artefatos ou terrenos em campo gratuitamente a cada manutenção. Explore essa vantagem com ameaças superiores, anulações e restrições aos adversários. Utilize manutenções adicionais e turnos extras para assumir o controle e vencer.",
     "cardCount": 108,
-    "sampleImages": [],
+    "sampleImages": [
+      "/images/decks/yu-gi-oh/braids-adepta-da-conjuracao.jpg",
+      "/images/decks/yu-gi-oh/teferi-mago-de-zhalfir.jpg",
+      "/images/decks/yu-gi-oh/dragao-branco-sob-a-lua-tempestuosa.jpg",
+      "/images/decks/yu-gi-oh/espadas-da-luz-reveladora-celestial.jpg",
+      "/images/decks/yu-gi-oh/gargula-esqueletica-sob-a-lua-sombria.jpg",
+      "/images/decks/yu-gi-oh/exodia-necross-a-grande-distorcao.jpg"
+    ],
     "tokens": [],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/8BeBmcg5CaJh",
