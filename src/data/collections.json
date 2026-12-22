@@ -439,17 +439,17 @@
     "cardCount": 106,
     "tokens": [
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/angel-token-vigilance-4-4.jpg?v=1797957445000",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/angel-token-vigilance-4-4.jpg",
         "name": "Angel Token Vigilance 4-4",
         "quantity": 4
       },
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/cofre-horadrico-de-luz-dourada.jpg?v=1797957445000",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/cofre-horadrico-de-luz-dourada.jpg",
         "name": "Cofre Horádrico de Luz Dourada",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/copy-anjos-token.jpg?v=1797957445000",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/copy-anjos-token.jpg",
         "name": "Copy Anjos Token",
         "quantity": 2
       }
@@ -554,7 +554,7 @@
     "slug": "dragon-ball",
     "name": "Dragon Ball",
     "image": "/images/covers/dragon-ball.jpg",
-    "description": "Deck temático de Dragon Ball (Comandante Jodah, the Unifier)",
+    "description": "Reviva o universo de Dragon Ball, reunindo Saiyajins, deuses, heróis e vilões em batalhas épicas retratadas em artes personalizadas full art.  Comandante: Jodah, the Unifier. Estilo: Aggro / Midrange / Lendárias. Cores: Cinco cores (WUBRG).  Acelere sua mana, invoque Jodah e conjure mágicas lendárias adicionais gratuitamente. Reúna guerreiros poderosos, amplifique sua força a cada criatura lendária e supere seus adversários com ataques explosivos e fases adicionais de combate.",
     "cardCount": 100,
     "tokens": [
       {
