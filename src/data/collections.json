@@ -715,5 +715,19 @@
     "manualUrl": "",
     "videoUrl": "",
     "hidden": false
+  },
+  {
+    "slug": "a-seita-da-carne",
+    "name": "A Seita da Carne",
+    "image": "/images/covers/a-seita-da-carne.jpg",
+    "description": "Sua campanha de RPG merece se tornar lendária!  A Seita da Carne é um deck Commander inspirado em uma campanha de D&D, que transforma personagens, NPCs, cenários, batalhas e momentos memoráveis em cartas de Magic com artes personalizadas full art.  Que tal transformar sua própria campanha em um deck exclusivo? A Forja Serafim dá vida às suas histórias, eternizando as aventuras do seu grupo em uma coleção personalizada.  Encomende seu deck e transforme suas memórias em lendas!",
+    "cardCount": 112,
+    "sampleImages": [],
+    "tokens": [],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "https://deckcheck.co/app/builder/WoJDpSI4g7gt",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
   }
 ]
