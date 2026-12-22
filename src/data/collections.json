@@ -653,5 +653,19 @@
     "manualUrl": "",
     "videoUrl": "",
     "hidden": false
+  },
+  {
+    "slug": "demon-slayer",
+    "name": "Demon Slayer",
+    "image": "/images/covers/demon-slayer.jpg",
+    "description": "Deck temático de Demon Slayer",
+    "cardCount": 116,
+    "sampleImages": [],
+    "tokens": [],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "https://deckcheck.co/app/builder/fZ9D2ut_0sYB",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
   }
 ]
