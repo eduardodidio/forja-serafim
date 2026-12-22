@@ -373,7 +373,7 @@
     "slug": "conflito-eterno",
     "name": "Conflito Eterno",
     "image": "/images/covers/conflito-eterno.jpg",
-    "description": "Deck temático Anjos e Demônios do universo de Diablo (Comandante Kaalia of the Vast)",
+    "description": "Testemunhe a guerra eterna entre anjos, demônios e dragões, onde forças celestiais e infernais colidem em artes personalizadas full art.  Comandante: Kaalia of the Vast. Estilo: Aggro / Midrange / Combo. Cores: Mardu (branco, preto e vermelho).  Acelere sua mana, proteja Kaalia e invoque criaturas colossais diretamente da mão sem pagar seus custos de mana. Domine o campo de batalha com ameaças devastadoras, reanimação, multiplicadores de dano e combos de combates infinitos.",
     "cardCount": 100,
     "tokens": [
       {
@@ -409,12 +409,12 @@
       {
         "image": "/images/tokens/conflito-eterno/wraith-token.jpg?v=1797957396000",
         "name": "Wraith Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/conflito-eterno/zombie-token.jpg?v=1797957396000",
         "name": "Zombie Token",
-        "quantity": 1
+        "quantity": 2
       }
     ],
     "sampleImages": [
