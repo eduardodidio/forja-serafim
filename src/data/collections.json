@@ -730,7 +730,38 @@
       "/images/decks/a-seita-da-carne/heroes-podium.jpg",
       "/images/decks/a-seita-da-carne/kenrith-the-returned-king-1.jpg"
     ],
-    "tokens": [],
+    "tokens": [
+      {
+        "image": "/images/tokens/a-seita-da-carne/confronto-epico-das-sombras.jpg",
+        "name": "Confronto Épico das Sombras",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/emblema-dourado-de-liankahar.jpg",
+        "name": "Emblema Dourado de Liankahar",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/espirito-dourado-com-espada-ornamentada-copia.jpg",
+        "name": "Espírito Dourado com Espada Ornamentada - Copia",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/kithkin-triceratops-da-elaria.jpg",
+        "name": "Kithkin - Tricerátops da Elaria",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/kithkin-urso-da-elaria.jpg",
+        "name": "Kithkin - Urso da Elaria",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/rato-da-elaria-na-mina-encantada.jpg",
+        "name": "Rato da Elaria na Mina Encantada",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/WoJDpSI4g7gt",
     "manualUrl": "",
