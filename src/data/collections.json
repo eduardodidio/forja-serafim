@@ -377,42 +377,42 @@
     "cardCount": 100,
     "tokens": [
       {
-        "image": "/images/tokens/conflito-eterno/blood-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/blood-token.jpg",
         "name": "Blood Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/copy-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/copy-token.jpg",
         "name": "Copy Token",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/elephant-3-3-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/elephant-3-3-token.jpg",
         "name": "Elephant 3-3 Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/fearie-dragon-fly-token-1-1.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/fearie-dragon-fly-token-1-1.jpg",
         "name": "Fearie Dragon Fly Token 1-1",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/shapeshifter-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/shapeshifter-token.jpg",
         "name": "Shapeshifter Token",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/treasure-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/treasure-token.jpg",
         "name": "Treasure Token",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/conflito-eterno/wraith-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/wraith-token.jpg",
         "name": "Wraith Token",
         "quantity": 2
       },
       {
-        "image": "/images/tokens/conflito-eterno/zombie-token.jpg?v=1797957396000",
+        "image": "/images/tokens/conflito-eterno/zombie-token.jpg",
         "name": "Zombie Token",
         "quantity": 2
       }
@@ -439,17 +439,17 @@
     "cardCount": 106,
     "tokens": [
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/angel-token-vigilance-4-4.jpg",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/angel-token-vigilance-4-4.jpg?v=1797957445000",
         "name": "Angel Token Vigilance 4-4",
-        "quantity": 2
+        "quantity": 4
       },
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/cofre-horadrico-de-luz-dourada.jpg",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/cofre-horadrico-de-luz-dourada.jpg?v=1797957445000",
         "name": "Cofre Horádrico de Luz Dourada",
         "quantity": 1
       },
       {
-        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/copy-anjos-token.jpg",
+        "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/copy-anjos-token.jpg?v=1797957445000",
         "name": "Copy Anjos Token",
         "quantity": 2
       }
