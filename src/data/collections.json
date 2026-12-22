@@ -58,7 +58,7 @@
   },
   {
     "slug": "cavaleiros-do-zodiaco",
-    "name": "Cavaleiros do Zodiaco",
+    "name": "Cavaleiros do Zodíaco",
     "image": "/images/covers/cavaleiros-do-zodiaco.jpg",
     "description": "Desperte seu cosmo no universo de Cavaleiros do Zodíaco, onde os Cavaleiros de Atena, guerreiros lendários e divindades ganham vida em artes personalizadas full art.  Comandante: Sidar Jabari of Zhalfir. Estilo: Midrange / Tribal de Cavaleiros / Reanimação. Cores: Esper (branco, azul e preto).  Reúna um exército de cavaleiros, ressuscite guerreiros do cemitério e proteja suas tropas. Supere seus adversários com sinergias tribais, ataques evasivos e golpes duplos devastadores.",
     "cardCount": 147,
@@ -811,8 +811,36 @@
     "image": "/images/covers/personalizados.jpg",
     "description": "Você também pode se tornar uma lenda em Magic: The Gathering!  Transformamos você, seus amigos, familiares, animais de estimação e momentos especiais em cartas personalizadas com artes premium full art.  Escolha uma carta, envie suas referências e deixe a Forja Serafim transformar sua ideia em realidade. Seja para presentear alguém, surpreender seu grupo de Commander ou eternizar uma memória, criamos uma carta com a sua identidade.",
     "cardCount": 100,
-    "sampleImages": [],
-    "tokens": [],
+    "sampleImages": [
+      "/images/decks/personalizados/arabella-abandoned-doll.jpg",
+      "/images/decks/personalizados/derevi-empyrial-tactician.jpg",
+      "/images/decks/personalizados/giada-font-of-hope.jpg",
+      "/images/decks/personalizados/minsc-boo-timeless-heroes.jpg",
+      "/images/decks/personalizados/rootha-mastering-the-moment.jpg",
+      "/images/decks/personalizados/the-ur-dragon.jpg"
+    ],
+    "tokens": [
+      {
+        "image": "/images/tokens/personalizados/ganax-astral-hunter.jpg",
+        "name": "Ganax, Astral Hunter",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/lathliss-dragon-queen.jpg",
+        "name": "Lathliss, Dragon Queen",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/sauron-the-dark-lord.jpg",
+        "name": "Sauron, the Dark Lord",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/zur-the-enchanter.jpg",
+        "name": "Zur the Enchanter",
+        "quantity": 1
+      }
+    ],
     "moxfieldUrl": "",
     "deckcheckUrl": "",
     "manualUrl": "",
