@@ -3,56 +3,101 @@
     {
       "id": "deck-commander",
       "label": "Deck Commander",
-      "subtitle": "100 cartas — frente e verso impressos",
+      "subtitle": "Escolha um dos decks tematicos disponiveis em nosso catalogo ou envie sua propria lista de cartas para impressao utilizando artes existentes.",
       "icon": "Swords",
-      "standardPrice": 250,
-      "foilPrice": 350,
+      "cardCount": "100 cartas",
+      "standardPrice": 299.9,
+      "foilPrice": 399.9,
       "unit": "deck",
       "highlight": false,
       "visible": true,
       "order": 1
     },
     {
-      "id": "deck-tematico",
-      "label": "Deck Temático Completo",
-      "subtitle": "Você escolhe o tema; criamos a identidade visual das 100 cartas e dos tokens",
-      "icon": "Palette",
-      "standardPrice": 500,
-      "foilPrice": 600,
+      "id": "deck-standard",
+      "label": "Deck Standard",
+      "subtitle": "Envie sua lista de cartas para impressao utilizando artes existentes.",
+      "icon": "Layers",
+      "cardCount": "60 cartas",
+      "standardPrice": 219.9,
+      "foilPrice": 299.9,
       "unit": "deck",
-      "highlight": true,
+      "highlight": false,
       "visible": true,
       "order": 2
     },
     {
+      "id": "deck-tematico",
+      "label": "Deck Tematico Sob Encomenda",
+      "subtitle": "Escolha um tema inedito, inspirado em animes, jogos, filmes, series, personagens ou ate mesmo em sua propria campanha de RPG. Desenvolvemos a identidade visual personalizada das 100 cartas e dos tokens, criando uma experiencia tematica unica para o seu deck.",
+      "icon": "Palette",
+      "cardCount": "100 cartas",
+      "standardPrice": 599.9,
+      "foilPrice": 699.9,
+      "unit": "deck",
+      "startsAt": true,
+      "highlight": true,
+      "visible": true,
+      "order": 3
+    },
+    {
       "id": "cartas-avulsas",
       "label": "Cartas Avulsas",
-      "subtitle": "Mínimo de 9 cartas",
+      "subtitle": "Minimo de 9 cartas",
       "icon": "Layers",
       "standardPrice": 5,
       "foilPrice": 8,
       "unit": "carta",
       "highlight": false,
       "visible": true,
-      "order": 3
+      "order": 4
     },
     {
       "id": "arte-personalizada",
       "label": "Arte Personalizada Avulsa",
-      "subtitle": "A impressão, quando solicitada, é cobrada à parte",
+      "subtitle": "Transforme pessoas, personagens e suas proprias ideias em cartas personalizadas, desenvolvidas especialmente para voce. A impressao, quando solicitada, e cobrada a parte.",
       "icon": "PenTool",
       "standardPrice": 25,
       "foilPrice": null,
       "unit": "arte",
       "highlight": false,
       "visible": true,
-      "order": 4
+      "order": 5
+    }
+  ],
+  "extras": [
+    {
+      "id": "verso-forja",
+      "label": "Verso Forja Serafim Impresso",
+      "description": "Nossos decks possuem verso preto como acabamento padrao, com a opcao de personalizacao utilizando a identidade visual da Forja Serafim.",
+      "icon": "Gem",
+      "prices": [
+        { "label": "Commander padrao", "price": 10 },
+        { "label": "Commander foil", "price": 40 },
+        { "label": "Standard padrao", "price": 10 },
+        { "label": "Standard foil", "price": 30 }
+      ]
+    },
+    {
+      "id": "laminacao",
+      "label": "Laminacao Quente Premium",
+      "description": "Acabamento adicional para proporcionar maior brilho e rigidez as cartas.",
+      "icon": "Sparkles",
+      "prices": [
+        { "label": "Commander", "price": 40 },
+        { "label": "Standard", "price": 30 },
+        { "label": "Cartas avulsas", "price": 1, "unit": "carta" }
+      ]
     }
   ],
   "notes": [
-    "Frete pago pelo cliente, na modalidade de envio de sua escolha.",
-    "Consulte a disponibilidade para decks temáticos. As vagas são limitadas e, em períodos de alta demanda, os pedidos entram em fila de espera.",
-    "Pedidos com características ou quantidade de artes especiais recebem orçamento individual."
+    "Todos os produtos sao proxies personalizados, nao oficiais de Magic: The Gathering.",
+    "Os valores incluem a criacao das artes e a producao do deck fisico, considerando a lista de cartas fornecida pelo cliente. A montagem personalizada da lista, quando solicitada, sera orcada separadamente.",
+    "Consulte a disponibilidade para encomendas tematicas. As vagas sao limitadas e, em periodos de alta demanda, os pedidos entram em fila de espera.",
+    "Artes desenvolvidas sob encomenda poderao integrar futuramente nosso catalogo. A exclusividade artistica devera ser negociada separadamente.",
+    "Pedidos especiais recebem orcamento individual.",
+    "Os prazos de producao sao informados no momento do orcamento, conforme a complexidade e a disponibilidade.",
+    "Frete pago pelo cliente, conforme a modalidade de envio escolhida entre as disponiveis."
   ],
   "shippingRegions": [
     {

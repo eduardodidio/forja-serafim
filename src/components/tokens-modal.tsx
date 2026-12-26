@@ -1,6 +1,7 @@
-import { useEffect } from "react";
+import { useEffect, useMemo } from "react";
 import { type Token } from "@/lib/store-data";
 import { Card3DTilt } from "./card-3d-tilt";
+import { Lightbox } from "@/components/lightbox";
 import { cacheBust } from "@/lib/cache-bust";
 
 type TokensModalProps = {
@@ -25,6 +26,11 @@ export function TokensModal({ tokens, isOpen, onClose }: TokensModalProps) {
       document.body.style.overflow = "";
     };
   }, [isOpen, onClose]);
+
+  const tokenImages = useMemo(
+    () => tokens.map((t) => cacheBust(t.image)),
+    [tokens],
+  );
 
   if (!isOpen) return null;
 
@@ -61,37 +67,54 @@ export function TokensModal({ tokens, isOpen, onClose }: TokensModalProps) {
             Tokens do Deck
           </h2>
 
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 lg:gap-6">
-            {tokens.map((token, i) => (
-              <div key={i} className="flex flex-col items-center gap-2">
-                <Card3DTilt className="relative w-full overflow-hidden rounded-2xl bg-card">
-                  <div onContextMenu={(e) => e.preventDefault()}>
-                    <img
-                      src={cacheBust(token.image)}
-                      alt={token.name}
-                      loading="lazy"
-                      width={400}
-                      height={560}
-                      className="size-full object-cover"
-                      style={
-                        {
-                          userSelect: "none",
-                          WebkitUserDrag: "none",
-                          pointerEvents: "none",
-                        } as React.CSSProperties
-                      }
-                      draggable={false}
-                    />
+          <Lightbox images={tokenImages} alt="Token">
+            {(openLightbox) => (
+              <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+                {tokens.map((token, i) => (
+                  <div key={i} className="flex flex-col items-center gap-2">
+                    <div
+                      className="cursor-pointer"
+                      onClick={() => openLightbox(i)}
+                      role="button"
+                      tabIndex={0}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          openLightbox(i);
+                        }
+                      }}
+                    >
+                    <Card3DTilt className="relative w-full overflow-hidden rounded-2xl bg-card">
+                      <div onContextMenu={(e) => e.preventDefault()}>
+                        <img
+                          src={tokenImages[i]}
+                          alt={token.name}
+                          loading="lazy"
+                          width={400}
+                          height={560}
+                          className="size-full object-cover"
+                          style={
+                            {
+                              userSelect: "none",
+                              WebkitUserDrag: "none",
+                              pointerEvents: "none",
+                            } as React.CSSProperties
+                          }
+                          draggable={false}
+                        />
+                      </div>
+                      {/* Quantity badge */}
+                      <span className="absolute top-2 right-2 flex size-7 items-center justify-center rounded-full bg-[oklch(0.75_0.09_82)] text-xs font-bold text-black sm:size-8 sm:text-sm">
+                        x{token.quantity}
+                      </span>
+                    </Card3DTilt>
+                    </div>
+                    <span className="text-center text-sm text-white/80">{token.name}</span>
                   </div>
-                  {/* Quantity badge */}
-                  <span className="absolute top-2 right-2 flex size-7 items-center justify-center rounded-full bg-[oklch(0.75_0.09_82)] text-xs font-bold text-black sm:size-8 sm:text-sm">
-                    x{token.quantity}
-                  </span>
-                </Card3DTilt>
-                <span className="text-center text-sm text-white/80">{token.name}</span>
+                ))}
               </div>
-            ))}
-          </div>
+            )}
+          </Lightbox>
         </div>
       </div>
 

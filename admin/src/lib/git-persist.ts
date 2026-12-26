@@ -1,6 +1,13 @@
 import { execFileSync } from "child_process";
 import { readFileSync, copyFileSync, unlinkSync } from "fs";
-import { PROJECT_ROOT, COLLECTIONS_JSON, TESTIMONIALS_JSON, SETTINGS_JSON } from "./paths.js";
+import {
+  PROJECT_ROOT,
+  COLLECTIONS_JSON,
+  TESTIMONIALS_JSON,
+  SETTINGS_JSON,
+  PRICING_JSON,
+  TESTIMONIALS_SETTINGS_JSON,
+} from "./paths.js";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -151,6 +158,8 @@ const FILES_TO_ADD = [
   "src/data/collections.json",
   "src/data/testimonials.json",
   "src/data/settings.json",
+  "src/data/pricing.json",
+  "src/data/testimonials-settings.json",
   "public/images/covers/",
   "public/images/decks/",
   "public/images/tokens/",
@@ -200,7 +209,13 @@ function sleep(ms: number): Promise<void> {
 // Conflict detection
 // ---------------------------------------------------------------------------
 
-const JSON_DATA_FILES = [COLLECTIONS_JSON, TESTIMONIALS_JSON, SETTINGS_JSON];
+const JSON_DATA_FILES = [
+  COLLECTIONS_JSON,
+  TESTIMONIALS_JSON,
+  SETTINGS_JSON,
+  PRICING_JSON,
+  TESTIMONIALS_SETTINGS_JSON,
+];
 
 /** Check whether a file on disk contains git conflict markers. */
 export function hasConflictMarkers(filePath: string): boolean {

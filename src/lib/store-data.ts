@@ -44,12 +44,28 @@ export type PricingProduct = {
   label: string;
   subtitle: string;
   icon: string;
+  cardCount?: string;
   standardPrice: number;
   foilPrice: number | null;
   unit: string;
+  startsAt?: boolean;
   highlight: boolean;
   visible: boolean;
   order: number;
+};
+
+export type ExtraPrice = {
+  label: string;
+  price: number;
+  unit?: string;
+};
+
+export type PricingExtra = {
+  id: string;
+  label: string;
+  description: string;
+  icon: string;
+  prices: ExtraPrice[];
 };
 
 export type ShippingRegion = {
@@ -63,6 +79,7 @@ export type ShippingRegion = {
 
 export type PricingData = {
   products: PricingProduct[];
+  extras: PricingExtra[];
   notes: string[];
   shippingRegions: ShippingRegion[];
 };
@@ -78,6 +95,7 @@ export const testimonials: Testimonial[] = allTestimonials
 export const WHATSAPP_URL: string = settingsData.whatsappUrl;
 export const pricing: PricingData = pricingData as PricingData;
 export const pricingProducts: PricingProduct[] = pricingData.products as PricingProduct[];
+export const pricingExtras: PricingExtra[] = (pricingData as PricingData).extras || [];
 export const shippingRegions: ShippingRegion[] = pricingData.shippingRegions as ShippingRegion[];
 export const pricingNotes: string[] = pricingData.notes;
 const settings = settingsData as {

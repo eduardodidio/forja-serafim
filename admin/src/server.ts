@@ -172,12 +172,22 @@ type PricingProduct = {
   label: string;
   subtitle: string;
   icon: string;
+  cardCount?: string;
   standardPrice: number;
   foilPrice: number | null;
   unit: string;
+  startsAt?: boolean;
   highlight: boolean;
   visible: boolean;
   order: number;
+};
+
+type PricingExtra = {
+  id: string;
+  label: string;
+  description: string;
+  icon: string;
+  prices: { label: string; price: number; unit?: string }[];
 };
 
 type ShippingRegion = {
@@ -191,6 +201,7 @@ type ShippingRegion = {
 
 type PricingData = {
   products: PricingProduct[];
+  extras: PricingExtra[];
   notes: string[];
   shippingRegions: ShippingRegion[];
 };
