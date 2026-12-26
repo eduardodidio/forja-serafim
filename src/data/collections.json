@@ -3,7 +3,7 @@
     "slug": "castlevania",
     "name": "Castlevania",
     "image": "/images/covers/castlevania.jpg",
-    "description": "Deck temático Castlevania (Comandante Edgar Markov)",
+    "description": "Adentre o universo gótico de Castlevania, onde Drácula, vampiros, caçadores e criaturas da noite ganham vida em artes personalizadas full art.  Comandante: Edgar Markov. Estilo: Aggro / Tribal de Vampiros / Aristocrats. Cores: Mardu (branco, preto e vermelho).  Lidere uma legião de vampiros, multiplique suas criaturas e fortaleça seu exército. Domine o campo de batalha com ataques devastadores, sacrifícios estratégicos, drenagem de vida e combos infinitos de perda de vida.",
     "cardCount": 113,
     "tokens": [
       {
@@ -58,9 +58,9 @@
   },
   {
     "slug": "cavaleiros-do-zodiaco",
-    "name": "Cavaleiros do Zodiaco",
+    "name": "Cavaleiros do Zodíaco",
     "image": "/images/covers/cavaleiros-do-zodiaco.jpg",
-    "description": "Deck temático Cavaleiros do Zodiaco (Comandante Sidar Jabari of Zhalfir)",
+    "description": "Desperte seu cosmo no universo de Cavaleiros do Zodíaco, onde os Cavaleiros de Atena, guerreiros lendários e divindades ganham vida em artes personalizadas full art.  Comandante: Sidar Jabari of Zhalfir. Estilo: Midrange / Tribal de Cavaleiros / Reanimação. Cores: Esper (branco, azul e preto).  Reúna um exército de cavaleiros, ressuscite guerreiros do cemitério e proteja suas tropas. Supere seus adversários com sinergias tribais, ataques evasivos e golpes duplos devastadores.",
     "cardCount": 147,
     "tokens": [
       {
@@ -71,7 +71,7 @@
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/token-human-1-1.jpg",
         "name": "Token Human 1-1",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/cavaleiros-de-athena-copia.jpg",
@@ -91,22 +91,22 @@
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/cavaleiros-deuses-de-asgard.jpg",
         "name": "Cavaleiros Deuses de Asgard",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/espectro-de-hades.jpg",
         "name": "Espectro de Hades",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/cavaleiros-de-prata-token-1-1-copia.jpg",
         "name": "Cavaleiros de Prata Token 1-1 - Copia",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/knight-token-2-2.jpg",
         "name": "Knight Token 2-2",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/o-monarca.jpg",
@@ -136,7 +136,7 @@
       {
         "image": "/images/tokens/cavaleiros-do-zodiaco/token-solder-1-1.jpg",
         "name": "Token Solder 1-1",
-        "quantity": 1
+        "quantity": 2
       }
     ],
     "sampleImages": [
@@ -157,7 +157,7 @@
     "slug": "final-fantasy-vii",
     "name": "Final Fantasy VII",
     "image": "/images/covers/final-fantasy-vii.jpg",
-    "description": "Deck temático FFVII  (Comandante Cloud, Midgar Mercenary)",
+    "description": "Reviva a jornada épica de Final Fantasy VII com personagens, armas lendárias e cenários icônicos em artes personalizadas full art.  Comandante: Cloud, Midgar Mercenary. Estilo: Voltron / Equipamentos. Cores: Mono White (branco).  Acelere sua mana, invoque Cloud e busque os equipamentos ideais. Duplique habilidades para gerar recursos, fortaleça e proteja seu comandante enquanto controla o campo de batalha. Finalize seus adversários com ataques devastadores, combates extras e dano de comandante.",
     "cardCount": 109,
     "tokens": [
       {
@@ -202,9 +202,9 @@
   },
   {
     "slug": "batman",
-    "name": "Batman",
+    "name": "Cavaleiro de Gotham",
     "image": "/images/covers/batman.jpg",
-    "description": "Deck temático Batman (Comandante Tony Stark // The Invincible Iron Man)",
+    "description": "Entre nas sombras de Gotham City, onde Batman, aliados, vilões e tecnologias ganham vida em artes personalizadas full art.  Comandante: Tony Stark // The Invincible Iron Man. Estilo: Midrange / Artefatos / Voltron. Cores: Izzet (azul e vermelho).  Acelere sua mana, transforme seu comandante e coloque artefatos poderosos em campo sem pagar seus custos de mana. Controle ameaças com anulações, fortaleça seu comandante com equipamentos e finalize os adversários com ataques devastadores.",
     "cardCount": 118,
     "tokens": [
       {
@@ -291,53 +291,53 @@
     "slug": "paraiso-celestial",
     "name": "Paraíso Celestial",
     "image": "/images/covers/paraiso-celestial.jpg",
-    "description": "Deck temático Anjos do universo de Diablo (Comandante Giada, Font of Hope)",
+    "description": "Ascenda ao Paraíso Celestial, um universo de anjos majestosos, arcanjos, templos sagrados e poder divino, retratados em artes personalizadas full art.  Comandante: Giada, Font of Hope. Estilo: Aggro / Tribal de Anjos / Lifegain. Cores: Mono White (branco).  Utilize Giada para acelerar a invocação de anjos, acumule marcadores +1/+1 e fortaleça seu exército através do ganho de vida. Proteja suas criaturas e domine o campo de batalha com uma legião celestial de ataques aéreos devastadores.",
     "cardCount": 100,
     "tokens": [
       {
         "image": "/images/tokens/paraiso-celestial/ajani-s-pridemate-token.jpg",
         "name": "Ajani's Pridemate Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/angel-soldier-token-1-1-copia.jpg",
         "name": "Angel Soldier Token 1-1 - Copia",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/angel-token-3-3.jpg",
         "name": "Angel Token 3-3",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/angel-token-4-4.jpg",
         "name": "Angel Token 4-4",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-1-1-02-copia.jpg",
         "name": "Angel Token Vigilance 1-1 02 - Copia",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/angel-token-vigilance-4-4-02-copia.jpg",
         "name": "Angel Token Vigilance 4-4 02 - Copia",
-        "quantity": 1
+        "quantity": 4
       },
       {
         "image": "/images/tokens/paraiso-celestial/copy-anjos-token.jpg",
         "name": "Copy Anjos Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/creature-token-spirit-1-1-flying-copia.jpg",
         "name": "Creature token Spirit 1-1 Flying - Copia",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/horadrim-token-2-2.jpg",
         "name": "Horadrim Token 2-2",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/paraiso-celestial/monarca.jpg",
@@ -352,7 +352,7 @@
       {
         "image": "/images/tokens/paraiso-celestial/token-bird-1-1-copia.jpg",
         "name": "Token Bird 1-1 - Copia",
-        "quantity": 1
+        "quantity": 2
       }
     ],
     "sampleImages": [
@@ -373,7 +373,7 @@
     "slug": "conflito-eterno",
     "name": "Conflito Eterno",
     "image": "/images/covers/conflito-eterno.jpg",
-    "description": "Deck temático Anjos e Demônios do universo de Diablo (Comandante Kaalia of the Vast)",
+    "description": "Testemunhe a guerra eterna entre anjos, demônios e dragões, onde forças celestiais e infernais colidem em artes personalizadas full art.  Comandante: Kaalia of the Vast. Estilo: Aggro / Midrange / Combo. Cores: Mardu (branco, preto e vermelho).  Acelere sua mana, proteja Kaalia e invoque criaturas colossais diretamente da mão sem pagar seus custos de mana. Domine o campo de batalha com ameaças devastadoras, reanimação, multiplicadores de dano e combos de combates infinitos.",
     "cardCount": 100,
     "tokens": [
       {
@@ -384,7 +384,7 @@
       {
         "image": "/images/tokens/conflito-eterno/copy-token.jpg",
         "name": "Copy Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/conflito-eterno/elephant-3-3-token.jpg",
@@ -394,12 +394,12 @@
       {
         "image": "/images/tokens/conflito-eterno/fearie-dragon-fly-token-1-1.jpg",
         "name": "Fearie Dragon Fly Token 1-1",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/conflito-eterno/shapeshifter-token.jpg",
         "name": "Shapeshifter Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/conflito-eterno/treasure-token.jpg",
@@ -409,12 +409,12 @@
       {
         "image": "/images/tokens/conflito-eterno/wraith-token.jpg",
         "name": "Wraith Token",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "image": "/images/tokens/conflito-eterno/zombie-token.jpg",
         "name": "Zombie Token",
-        "quantity": 1
+        "quantity": 2
       }
     ],
     "sampleImages": [
@@ -435,13 +435,13 @@
     "slug": "paraiso-celestial-mas-com-mais-cores",
     "name": "Paraíso Celestial, mas com mais cores",
     "image": "/images/covers/paraiso-celestial-mas-com-mais-cores.jpg",
-    "description": "Deck temático de Anjos das 5 cores no tema de Diablo (Comandante Seluma, Light of Aysen)",
+    "description": "Explore um Paraíso Celestial onde anjos e arcanjos de diferentes forças divinas se unem em artes personalizadas full art.  Comandante: Seluma, Light of Aysen. Estilo: Midrange / Tribal de Anjos / Reanimação / Combo. Cores: Cinco cores (WUBRG).  Acelere sua mana, descarte anjos poderosos e ressuscite-os através dos ataques de Seluma. Fortaleça e proteja sua legião celestial, dominando o campo de batalha com multiplicadores de dano, ataques aéreos e combos de combates infinitos.",
     "cardCount": 106,
     "tokens": [
       {
         "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/angel-token-vigilance-4-4.jpg",
         "name": "Angel Token Vigilance 4-4",
-        "quantity": 2
+        "quantity": 4
       },
       {
         "image": "/images/tokens/paraiso-celestial-mas-com-mais-cores/cofre-horadrico-de-luz-dourada.jpg",
@@ -470,9 +470,9 @@
   },
   {
     "slug": "arahbo-roar-of-the-world-premium",
-    "name": "Arahbo, Roar of the World Premium",
+    "name": "Bando de Arahbo",
     "image": "/images/covers/arahbo-roar-of-the-world-premium.jpg",
-    "description": "Deck de Arahbo com artes premium (Comandante Arahbo, Roar of the World)",
+    "description": "Explore um universo de felinos majestosos, guerreiros leoninos e criaturas selvagens em artes premium full art, exaltando a força e a imponência da natureza.  Comandante: Arahbo, Roar of the World. Companheiro: Kaheera, the Orphanguard. Estilo: Aggro / Tribal de Felinos. Cores: Selesnya (verde e branco).  Pressione desde os primeiros turnos com a Eminência de Arahbo, multiplique seus felinos, fortaleça e proteja sua alcateia. Finalize com atropelar, golpe duplo e ataques massivos.",
     "cardCount": 125,
     "tokens": [
       {
@@ -554,8 +554,8 @@
     "slug": "dragon-ball",
     "name": "Dragon Ball",
     "image": "/images/covers/dragon-ball.jpg",
-    "description": "Deck temático de Dragon Ball (Comandante Jodah, the Unifier)",
-    "cardCount": 100,
+    "description": "Reviva o universo de Dragon Ball, reunindo Saiyajins, deuses, heróis e vilões em batalhas épicas retratadas em artes personalizadas full art.  Comandante: Jodah, the Unifier. Estilo: Aggro / Midrange / Lendárias. Cores: Cinco cores (WUBRG).  Acelere sua mana, invoque Jodah e conjure mágicas lendárias adicionais gratuitamente. Reúna guerreiros poderosos, amplifique sua força a cada criatura lendária e supere seus adversários com ataques explosivos e fases adicionais de combate.",
+    "cardCount": 110,
     "tokens": [
       {
         "image": "/images/tokens/dragon-ball/bird.jpg",
@@ -604,9 +604,9 @@
   },
   {
     "slug": "dota",
-    "name": "Dota",
+    "name": "Dota 2",
     "image": "/images/covers/dota.jpg",
-    "description": "Deck temático do universo de Dota 2 (Comandante Rodolf Duskbringer)",
+    "description": "Entre no universo de Dota 2, onde heróis, criaturas e forças ancestrais dos Radiant e Dire ganham vida em artes personalizadas full art.  Comandante: Rodolf Duskbringer. Estilo: Midrange / Lifegain / Controle. Cores: Orzhov (branco e preto).  Estabeleça fontes de ganho de vida, transforme cura em perda de vida dos adversários e controle ameaças com remoções. Acumule recursos, reanime criaturas poderosas e finalize a partida com habilidades e mágicas de drenagem massiva de vida.",
     "cardCount": 113,
     "sampleImages": [
       "/images/decks/dota/b1-drana-and-linvala-01.jpg",
@@ -650,6 +650,204 @@
     ],
     "moxfieldUrl": "",
     "deckcheckUrl": "https://deckcheck.co/app/builder/ZPfiUQVX27J6",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
+  },
+  {
+    "slug": "demon-slayer",
+    "name": "Demon Slayer",
+    "image": "/images/covers/demon-slayer.jpg",
+    "description": "Explore o universo de Demon Slayer: Kimetsu no Yaiba com artes exclusivas full art dos Caçadores de Demônios, Hashiras e vilões.  Comandante: Kenrith, the Returned King. Estilo: Midrange / Criaturas / Valor. Cores: WUBRG (cinco cores).  Uma estratégia versátil que combina criaturas poderosas, sinergias, geração de recursos e habilidades de suporte, buscando dominar o campo de batalha e superar os adversários através do combate.",
+    "cardCount": 116,
+    "sampleImages": [
+      "/images/decks/demon-slayer/kagaya-ubuyashiki-sob-as-glicinias.jpg",
+      "/images/decks/demon-slayer/annie-joins-up.jpg",
+      "/images/decks/demon-slayer/motor-litoforme.jpg",
+      "/images/decks/demon-slayer/raffine-s-tower.jpg",
+      "/images/decks/demon-slayer/raiyuu-storm-s-edge.jpg",
+      "/images/decks/demon-slayer/tita-do-tumulo.jpg"
+    ],
+    "tokens": [
+      {
+        "image": "/images/tokens/demon-slayer/beast-3-3.jpg",
+        "name": "Beast 3-3",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/copy.jpg",
+        "name": "Copy",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/elefante-3-3.jpg",
+        "name": "Elefante 3-3",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/demon-slayer/goblin-1-1.jpg",
+        "name": "Goblin 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/humano-1-1.jpg",
+        "name": "Humano 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/humano-soldado-1-1.jpg",
+        "name": "Humano Soldado 1-1",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/demon-slayer/tesouro.jpg",
+        "name": "Tesouro",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/demon-slayer/zumbi-2-2.jpg",
+        "name": "Zumbi 2-2",
+        "quantity": 2
+      }
+    ],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "https://deckcheck.co/app/builder/fZ9D2ut_0sYB",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
+  },
+  {
+    "slug": "a-seita-da-carne",
+    "name": "Campanha de D&D",
+    "image": "/images/covers/a-seita-da-carne.jpg",
+    "description": "Sua campanha de RPG merece se tornar lendária!  A Seita da Carne é um deck Commander inspirado em uma campanha de D&D, que transforma personagens, NPCs, cenários, batalhas e momentos memoráveis em cartas de Magic com artes personalizadas full art.  Que tal transformar sua própria campanha em um deck exclusivo? A Forja Serafim dá vida às suas histórias, eternizando as aventuras do seu grupo em uma coleção personalizada.  Encomende seu deck e transforme suas memórias em lendas!",
+    "cardCount": 112,
+    "sampleImages": [
+      "/images/decks/a-seita-da-carne/archdruid-s-charm.jpg",
+      "/images/decks/a-seita-da-carne/dismember.jpg",
+      "/images/decks/a-seita-da-carne/kellan-joins-up.jpg",
+      "/images/decks/a-seita-da-carne/kogla-the-titan-ape.jpg",
+      "/images/decks/a-seita-da-carne/heroes-podium.jpg",
+      "/images/decks/a-seita-da-carne/kenrith-the-returned-king-1.jpg"
+    ],
+    "tokens": [
+      {
+        "image": "/images/tokens/a-seita-da-carne/confronto-epico-das-sombras.jpg",
+        "name": "Confronto Épico das Sombras",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/emblema-dourado-de-liankahar.jpg",
+        "name": "Emblema Dourado de Liankahar",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/espirito-dourado-com-espada-ornamentada-copia.jpg",
+        "name": "Espírito Dourado com Espada Ornamentada - Copia",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/kithkin-triceratops-da-elaria.jpg",
+        "name": "Kithkin - Tricerátops da Elaria",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/kithkin-urso-da-elaria.jpg",
+        "name": "Kithkin - Urso da Elaria",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/a-seita-da-carne/rato-da-elaria-na-mina-encantada.jpg",
+        "name": "Rato da Elaria na Mina Encantada",
+        "quantity": 1
+      }
+    ],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "https://deckcheck.co/app/builder/WoJDpSI4g7gt",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
+  },
+  {
+    "slug": "yu-gi-oh",
+    "name": "Yu-Gi-Oh!",
+    "image": "/images/covers/yu-gi-oh.jpg",
+    "description": "Reviva o universo de Yu-Gi-Oh! com duelistas e monstros lendários em artes personalizadas full art.  Comandante: Braids, Conjurer Adept. Estilo: Controle / Group Hug / Big Mana. Cores: Mono Blue (azul).  Braids permite que todos os jogadores coloquem criaturas, artefatos ou terrenos em campo gratuitamente a cada manutenção. Explore essa vantagem com ameaças superiores, anulações e restrições aos adversários. Utilize manutenções adicionais e turnos extras para assumir o controle e vencer.",
+    "cardCount": 108,
+    "sampleImages": [
+      "/images/decks/yu-gi-oh/braids-adepta-da-conjuracao.jpg",
+      "/images/decks/yu-gi-oh/teferi-mago-de-zhalfir.jpg",
+      "/images/decks/yu-gi-oh/dragao-branco-sob-a-lua-tempestuosa.jpg",
+      "/images/decks/yu-gi-oh/espadas-da-luz-reveladora-celestial.jpg",
+      "/images/decks/yu-gi-oh/gargula-esqueletica-sob-a-lua-sombria.jpg",
+      "/images/decks/yu-gi-oh/exodia-necross-a-grande-distorcao.jpg"
+    ],
+    "tokens": [
+      {
+        "image": "/images/tokens/yu-gi-oh/token-copy.jpg",
+        "name": "Token Copy",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/yu-gi-oh/token-passaro.jpg",
+        "name": "Token Passaro",
+        "quantity": 2
+      },
+      {
+        "image": "/images/tokens/yu-gi-oh/token-tesouro.jpg",
+        "name": "Token Tesouro",
+        "quantity": 1
+      }
+    ],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "https://deckcheck.co/app/builder/8BeBmcg5CaJh",
+    "manualUrl": "",
+    "videoUrl": "",
+    "hidden": false
+  },
+  {
+    "slug": "personalizados",
+    "name": "Personalizados",
+    "image": "/images/covers/personalizados.jpg",
+    "description": "Você também pode se tornar uma lenda em Magic: The Gathering!  Transformamos você, seus amigos, familiares, animais de estimação e momentos especiais em cartas personalizadas com artes premium full art.  Escolha uma carta, envie suas referências e deixe a Forja Serafim transformar sua ideia em realidade. Seja para presentear alguém, surpreender seu grupo de Commander ou eternizar uma memória, criamos uma carta com a sua identidade.",
+    "cardCount": 100,
+    "sampleImages": [
+      "/images/decks/personalizados/arabella-abandoned-doll.jpg",
+      "/images/decks/personalizados/derevi-empyrial-tactician.jpg",
+      "/images/decks/personalizados/giada-font-of-hope.jpg",
+      "/images/decks/personalizados/minsc-boo-timeless-heroes.jpg",
+      "/images/decks/personalizados/the-ur-dragon.jpg",
+      "/images/decks/personalizados/mylena-duquesa-do-esplendor.jpg"
+    ],
+    "tokens": [
+      {
+        "image": "/images/tokens/personalizados/ganax-astral-hunter.jpg",
+        "name": "Ganax, Astral Hunter",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/lathliss-dragon-queen.jpg",
+        "name": "Lathliss, Dragon Queen",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/sauron-the-dark-lord.jpg",
+        "name": "Sauron, the Dark Lord",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/zur-the-enchanter.jpg",
+        "name": "Zur the Enchanter",
+        "quantity": 1
+      },
+      {
+        "image": "/images/tokens/personalizados/rootha-mastering-the-moment.jpg",
+        "name": "Rootha, Mastering the Moment",
+        "quantity": 1
+      }
+    ],
+    "moxfieldUrl": "",
+    "deckcheckUrl": "",
     "manualUrl": "",
     "videoUrl": "",
     "hidden": false
